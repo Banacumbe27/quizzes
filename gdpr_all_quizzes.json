@@ -1,0 +1,1442 @@
+[
+  {
+    "question_text": "28. A company claims a legitimate interest in selling employees’ health data to advertisers. It does not assess the impact on employees or consider alternatives. Is this lawful?",
+    "choices": [
+      "No, because a legitimate interest must be balanced against the rights and freedoms of data subjects and be necessary",
+      "Yes, because health data is not personal data",
+      "Yes, because the company has a commercial interest",
+      "No, because only public authorities may use legitimate interests"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "No, because a legitimate interest must be balanced against the rights and freedoms of data subjects and be necessary",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "29. A marketing firm buys a database of 100,000 contacts from a broker. The broker obtained the data by hacking a competitor’s CRM system. The firm does not verify the source and sends promotional messages. What is the correct conclusion?",
+    "choices": [
+      "The processing is lawful because marketing is a legitimate interest",
+      "The processing is lawful if recipients can unsubscribe",
+      "The processing is lawful if the firm has a legitimate business purpose",
+      "The processing is unlawful because the data was obtained illegally and the firm did not verify its source"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "The processing is unlawful because the data was obtained illegally and the firm did not verify its source",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "3. Which statement best describes the relationship between lawfulness, fairness and transparency under Article 5(1)(a) GDPR?",
+    "choices": [
+      "Fairness replaces the need for a lawful basis",
+      "Transparency applies only to public authorities",
+      "A controller may choose any one element to satisfy",
+      "All three elements must be satisfied together"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "All three elements must be satisfied together",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "30. A fitness app collected health data with explicit consent for fitness tracking. Its policy promised deletion after two years of inactivity, but it kept the data and later sold it to a pharmaceutical company for research. Why is this unlawful?",
+    "choices": [
+      "Only because the app did not obtain a contract",
+      "Because the consent had expired, the retention promise was breached, and the new purpose was never consented to",
+      "Because pharmaceutical companies cannot receive personal data under any circumstances",
+      "Because health data can never be processed"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Because the consent had expired, the retention promise was breached, and the new purpose was never consented to",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "31. A fake loan website collects applicants’ identity and bank details, then uses them to create fraudulent identities and open bank accounts. Which conclusion is correct?",
+    "choices": [
+      "The processing is lawful under legitimate interests",
+      "The processing is unlawful because it is part of a criminal scheme",
+      "The processing is lawful because applicants submitted the data voluntarily",
+      "The processing is lawful because the website has a privacy policy"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "The processing is unlawful because it is part of a criminal scheme",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "32. A hacker steals dating-site users’ private messages and threatens to disclose them unless they pay money. Which statement is correct?",
+    "choices": [
+      "The processing is lawful if the hacker deletes the data after payment",
+      "The processing is lawful because the messages were already online",
+      "The processing is unlawful because hacking, disclosure threats and blackmail are unlawful",
+      "The processing is lawful because the users chose to use the site"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The processing is unlawful because hacking, disclosure threats and blackmail are unlawful",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "33. A doctor tells a neighbour, in casual conversation, that a patient is receiving HIV treatment, despite a duty of confidentiality. The patient later suffers stigma and loses her job. Why is the processing unlawful?",
+    "choices": [
+      "Because the doctor lacked a lawful basis and breached a duty of confidence",
+      "Because doctors may never process patient data",
+      "Because HIV data is not personal data",
+      "Because the neighbour is a data controller"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Because the doctor lacked a lawful basis and breached a duty of confidence",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "34. A police officer authorised to access security cameras for serious-crime investigations instead monitors his ex-girlfriend’s movements and saves footage for private viewing. Why is this unlawful?",
+    "choices": [
+      "Because camera footage is not personal data",
+      "Because he exceeds his legal powers and uses them improperly for a private purpose",
+      "Because police officers can never access camera footage",
+      "Because he should have obtained consent from the ex-girlfriend"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Because he exceeds his legal powers and uses them improperly for a private purpose",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "35. A training company photocopies an entire copyrighted book, scans it, and emails it to 500 students while storing their contact details for distribution. Which issue makes the processing unlawful?",
+    "choices": [
+      "A breach of copyright, alongside possible issues with the personal data processing",
+      "The students’ email addresses are not personal data",
+      "Copyright law prevents all use of student data",
+      "The company should have relied on vital interests"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "A breach of copyright, alongside possible issues with the personal data processing",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "36. An IT contractor is contractually prohibited from retaining or sharing a bank’s customer data after developing an app. It keeps a copy of 10,000 customer records to demonstrate the product to prospective clients. Why is this unlawful?",
+    "choices": [
+      "Because the contractor has a legitimate interest in demonstrating its product",
+      "Because contractual restrictions cannot apply to personal data",
+      "Because it breaches an enforceable contractual agreement and processes data beyond the agreed purpose",
+      "Because banks must always share customer data with contractors"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Because it breaches an enforceable contractual agreement and processes data beyond the agreed purpose",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "37. A telecom company retains full call histories of five million customers for five years although industry rules permit retention for only six months absent a law-enforcement request. Why is this unlawful?",
+    "choices": [
+      "Because call logs are not personal data",
+      "Because telecom companies may never store call data",
+      "Because the company should have obtained consent from every caller",
+      "Because it breaches industry-specific legislation or regulations"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Because it breaches industry-specific legislation or regulations",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "38. A government requires intelligence agencies to collect and store all citizens’ phone, internet, location and email data for two years, without individualised suspicion or judicial authorisation. Why may this be unlawful?",
+    "choices": [
+      "Because the ECHR prohibits all government data processing",
+      "Because the interference may breach the European Convention on Human Rights as unnecessary and disproportionate",
+      "Because mass surveillance is always permitted for security",
+      "Because citizens were not asked for consent"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Because the interference may breach the European Convention on Human Rights as unnecessary and disproportionate",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "39. After unlawfully processing a person’s data, a company later identifies a valid lawful basis and continues processing. Can this cure the earlier unlawfulness?",
+    "choices": [
+      "Yes, because a lawful basis can be added at any time",
+      "Yes, if the company updates its privacy notice",
+      "Yes, if the person does not complain",
+      "No; the controller cannot cure an earlier breach simply by finding a lawful basis afterwards"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "No; the controller cannot cure an earlier breach simply by finding a lawful basis afterwards",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "4. Which of the following can constitute valid GDPR consent?",
+    "choices": [
+      "A pre-ticked box in an online form",
+      "Silence after receiving a privacy notice",
+      "A clear affirmative action, such as ticking an unticked box",
+      "Continued use of a website"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "A clear affirmative action, such as ticking an unticked box",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "40. A person’s data has been processed unlawfully. Which rights may follow automatically from that unlawfulness?",
+    "choices": [
+      "Only the right to receive compensation",
+      "No rights arise unless a court orders them",
+      "The right to erasure and, alternatively, the right to restriction of processing",
+      "Only the right to access the data"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The right to erasure and, alternatively, the right to restriction of processing",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "5. Which element of valid consent requires that the individual has a genuine and voluntary choice?",
+    "choices": [
+      "Freely given",
+      "Unambiguous",
+      "Documented",
+      "Specific"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Freely given",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "6. For consent to be informed, the data subject must be told, among other matters, that:",
+    "choices": [
+      "Consent applies automatically to all future purposes",
+      "Consent may be withdrawn at any time",
+      "Withdrawal requires a court order",
+      "Consent cannot be withdrawn once given"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Consent may be withdrawn at any time",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "7. Which lawful basis requires a balancing test between the controller’s interest and the rights and freedoms of the data subject?",
+    "choices": [
+      "Legal obligation",
+      "Vital interests",
+      "Legitimate interests",
+      "Consent"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Legitimate interests",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "8. Which lawful basis is generally reserved for genuine emergencies where processing is necessary to protect someone’s life?",
+    "choices": [
+      "Public task",
+      "Legitimate interests",
+      "Vital interests",
+      "Contract"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Vital interests",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "9. An online shop requires customers to accept marketing emails, transfer of data to non-EU providers, and sharing data with partners in one combined consent box before completing a purchase. What is the main consent problem?",
+    "choices": [
+      "The shop has no legal obligation to process orders",
+      "Marketing is always prohibited under the GDPR",
+      "The consent is not freely given because it bundles distinct purposes",
+      "The customers are not data subjects"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The consent is not freely given because it bundles distinct purposes",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "1. Under Article 6 GDPR, how many lawful bases must a controller satisfy before processing personal data?",
+    "choices": [
+      "All six",
+      "Exactly two",
+      "At least one",
+      "None, if the data is anonymous"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "At least one",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "10. A website uses a pre-ticked box stating: “I agree to receive personalised advertisements.” Users who do not change it receive ads. Is this valid consent?",
+    "choices": [
+      "Yes, because the box is visible",
+      "No, because consent cannot be inferred from a pre-ticked box",
+      "Yes, because use of the website implies agreement",
+      "No, because advertising requires a contract"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "No, because consent cannot be inferred from a pre-ticked box",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "11. An employer tells staff that they must consent to continuous location tracking or lose access to the staff canteen. Many employees agree because they fear losing a workplace benefit. What is the most likely issue?",
+    "choices": [
+      "The consent is not freely given because there is no genuine choice",
+      "The employer has a legal obligation to track staff",
+      "Location data is not personal data",
+      "The employer must rely on vital interests"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "The consent is not freely given because there is no genuine choice",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "12. A fitness app asks users to consent separately to fitness tracking, marketing emails, and sharing data with named research partners. Each request has its own unticked box and can be refused independently. How should this be assessed?",
+    "choices": [
+      "Valid only if the app obtains consent from a public authority",
+      "Invalid, because consent must be written on paper",
+      "Valid in principle, because the purposes are separated and refusal is possible",
+      "Invalid, because there are too many consent requests"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Valid in principle, because the purposes are separated and refusal is possible",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "13. A company collects email addresses for order confirmations but later uses them for political campaigning without fresh consent or another appropriate basis. What is the best conclusion?",
+    "choices": [
+      "The new use is lawful because the emails were already collected",
+      "The company may rely on public task",
+      "The new use is unlawful because it exceeds the original specific consent",
+      "The company may rely on vital interests"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The new use is unlawful because it exceeds the original specific consent",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "14. A user clicks “Accept all cookies” after a clear notice explains that advertising cookies will be used, by whom, and how to withdraw consent. The box is unticked by default. What is the likely status of consent?",
+    "choices": [
+      "Invalid because cookies always require a contract",
+      "Valid in principle because it is specific, informed and given by clear affirmative action",
+      "Valid because silence is sufficient",
+      "Invalid because consent must be notarised"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Valid in principle because it is specific, informed and given by clear affirmative action",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "15. A company’s privacy notice says that consent may be withdrawn only by sending a registered letter and waiting 90 days. What is wrong?",
+    "choices": [
+      "The company must obtain consent from the supervisory authority",
+      "Consent withdrawal must be as easy as giving consent",
+      "Nothing; withdrawal may always be made difficult",
+      "Withdrawal is impossible once processing has begun"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Consent withdrawal must be as easy as giving consent",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "16. A customer buys a laptop online. The retailer processes the customer’s name, delivery address and payment details to fulfil and deliver the order. Which lawful basis is most appropriate?",
+    "choices": [
+      "Vital interests",
+      "Contract",
+      "Consent",
+      "Public task"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Contract",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "17. Before opening a bank account, an applicant provides identity documents so the bank can carry out identity-verification steps at the applicant’s request. Which lawful basis best fits the processing?",
+    "choices": [
+      "Legitimate interests",
+      "Legal obligation",
+      "Consent",
+      "Contract / steps at the data subject’s request before entering a contract"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Contract / steps at the data subject’s request before entering a contract",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "18. A retailer uses customers’ purchase history to send them unsolicited political advertisements. The customers only expected order-related communications. Which lawful basis is least appropriate?",
+    "choices": [
+      "Vital interests, because customers may be interested",
+      "Contract, because the processing is not necessary to perform the purchase contract",
+      "Legal obligation, because retailers must send political adverts",
+      "Public task, because retailers exercise official authority"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Contract, because the processing is not necessary to perform the purchase contract",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "19. A payroll department reports employees’ salary and tax data to the tax authority because tax law requires it. Which lawful basis applies?",
+    "choices": [
+      "Legitimate interests",
+      "Vital interests",
+      "Consent",
+      "Legal obligation"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Legal obligation",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "2. Which of the following is NOT one of the six lawful bases in Article 6 GDPR?",
+    "choices": [
+      "Consent",
+      "Data minimisation",
+      "Legal obligation",
+      "Contract"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Data minimisation",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "20. A company wishes to retain customer transaction records for seven years because financial regulations require it. Employees have not been asked for consent. Is the retention lawful on this basis?",
+    "choices": [
+      "Yes, because the company has a legitimate interest",
+      "No, because legal obligations cannot justify processing",
+      "Yes, if retention is necessary to comply with the legal obligation",
+      "No, because consent is always required"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Yes, if retention is necessary to comply with the legal obligation",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "21. A man collapses unconscious in a shopping mall. Paramedics read his medical-alert card to learn about a severe drug allergy and contact his wife. Which lawful basis is most appropriate?",
+    "choices": [
+      "Legitimate interests",
+      "Consent",
+      "Contract",
+      "Vital interests"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Vital interests",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "22. A hospital accesses an unconscious patient’s medical records to provide urgent, life-saving treatment. The patient cannot give consent. Which basis is most appropriate?",
+    "choices": [
+      "Vital interests",
+      "Contract",
+      "Public task",
+      "Legitimate interests"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Vital interests",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "23. A government vehicle-registration agency processes driver and vehicle data to perform licensing and road-safety functions assigned to it by legislation. Which lawful basis applies?",
+    "choices": [
+      "Contract",
+      "Consent",
+      "Vital interests",
+      "Public task"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Public task",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "24. A city council processes residents’ data to administer a statutory housing-benefit scheme. The task is established by law and the processing is necessary. Which lawful basis applies?",
+    "choices": [
+      "Public task",
+      "Legitimate interests",
+      "Vital interests",
+      "Consent"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Public task",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "25. A private company decides, without any legal mandate, to collect residents’ data for a general “public benefit” project. Can it rely on public task?",
+    "choices": [
+      "No, because the task must be in the public interest or involve official authority and be established by law",
+      "No, because public task requires consent",
+      "Yes, because all companies exercise public authority",
+      "Yes, because its purpose is beneficial"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "No, because the task must be in the public interest or involve official authority and be established by law",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "26. A company installs CCTV in common workplace areas to prevent theft and protect safety. It assesses whether the intrusion is necessary and balances it against employees’ rights. Which lawful basis may be appropriate?",
+    "choices": [
+      "Legal obligation",
+      "Consent",
+      "Vital interests",
+      "Legitimate interests"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Legitimate interests",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "27. A news website uses visitors’ browsing data to improve site security and prevent fraudulent accounts. It documents its interest, considers less intrusive alternatives, and offers an opt-out. Which basis may be appropriate?",
+    "choices": [
+      "Legitimate interests",
+      "Contract",
+      "Public task",
+      "Vital interests"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Legitimate interests",
+    "source": "Qwen_json_20261212_mv48jxsmd.json"
+  },
+  {
+    "question_text": "A small bakery's online order form asks only for name, phone number and pickup time. The bakery therefore collects only data that is adequate, relevant and ______.",
+    "choices": [
+      "limited",
+      "public",
+      "optional",
+      "permanent"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "limited",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A GP passes his patient list to his wife's travel agency to offer recuperation holidays. Which statement is INCORRECT?",
+    "choices": [
+      "Patients would not expect their list to be used this way.",
+      "The disclosure is likely incompatible with the original purpose.",
+      "The disclosure is compatible because recuperation is health-related.",
+      "The link between medical treatment and holiday offers is weak."
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The disclosure is compatible because recuperation is health-related.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A new purpose is acceptable only in three situations: it is compatible, there is specific consent, or there is a clear ______ provision.",
+    "choices": [
+      "commercial",
+      "internal",
+      "verbal",
+      "legal"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "legal",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A survey team asks whether each question is relevant to its research aim. Which statement reflects data minimisation?",
+    "choices": [
+      "Every field should be kept, in case it is useful in another project.",
+      "Every field is acceptable once respondents agree to answer it.",
+      "Every field is acceptable if the answers are stored for a short time.",
+      "Every field must earn its place by linking to the purpose."
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Every field must earn its place by linking to the purpose.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A debt collector found its debtor and ruled out two namesakes. It keeps only a basic record of them and deletes the rest, because holding more would exceed what is needed to achieve the ______.",
+    "choices": [
+      "audit",
+      "claim",
+      "profit",
+      "purpose"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "purpose",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A pharmacy's loyalty app asks for a customer's name and email. Developers also want to collect 'chronic conditions' in case of future offers. Which statement is correct?",
+    "choices": [
+      "Health conditions may be collected if the database is later encrypted.",
+      "Health conditions may be collected because they might be useful someday.",
+      "Health conditions may be collected because customers use a pharmacy anyway.",
+      "Health conditions should not be collected unless the stated purpose truly needs them."
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Health conditions should not be collected unless the stated purpose truly needs them.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A shop asks for a customer's full ID for a discount card. Which statement is INCORRECT?",
+    "choices": [
+      "Excess data fails the necessity test even when it is volunteered.",
+      "The shop should ask whether the discount works without the ID.",
+      "Because the customer volunteers the ID, the data cannot be excessive.",
+      "The shop should keep only the fields the purpose needs."
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Because the customer volunteers the ID, the data cannot be excessive.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A bank assesses whether using loan data for a new product is compatible. The first factor it checks is any ______ between the original purpose and the new one.",
+    "choices": [
+      "fee",
+      "copy",
+      "delay",
+      "link"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "link",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A hospital archives anonymised, encrypted patient records in a national archive for public-interest purposes. The GDPR treats such archiving as ______ with the original treatment purpose, subject to safeguards.",
+    "choices": [
+      "compatible",
+      "identical",
+      "incompatible",
+      "unrelated"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "compatible",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "An airline collected passenger data to issue tickets. Before reusing it for an unrelated credit-scoring product, it checks whether the reuse is what passengers would reasonably ______.",
+    "choices": [
+      "refuse",
+      "forget",
+      "ignore",
+      "expect"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "expect",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A manager asks whether a less intrusive alternative could reasonably fulfil the purpose. If it could, collecting the data is not ______.",
+    "choices": [
+      "secret",
+      "permanent",
+      "necessary",
+      "recorded"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "necessary",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A company holds the blood groups of all 800 staff, but only 60 do hazardous work. Which statement is correct?",
+    "choices": [
+      "Holding every blood group is justified because the staff did not object.",
+      "Holding every blood group is justified because accidents can happen anywhere.",
+      "Holding blood groups of the other staff is likely excessive and irrelevant.",
+      "Holding every blood group is justified if the HR team can access them."
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Holding blood groups of the other staff is likely excessive and irrelevant.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "An e-commerce site tells customers 'we use your data to improve our services'. A regulator calls this too vague. Which statement is correct?",
+    "choices": [
+      "A broad statement is enough, because the site can narrow it later.",
+      "A broad statement is enough because purposes need not be written down.",
+      "A broad statement is enough if it is placed at the bottom of the page.",
+      "The purpose must be specific and identifiable, not left in vague general terms."
+    ],
+    "answer_key": 3,
+    "detailed_answer": "The purpose must be specific and identifiable, not left in vague general terms.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A fitness app collected health data with consent for 'fitness tracking' and then sold the database to a pharmaceutical company. The sale breaches purpose limitation because users never ______ to this new purpose.",
+    "choices": [
+      "consented",
+      "applied",
+      "subscribed",
+      "objected"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "consented",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A club's early data (names and emails) becomes insufficient as membership grows and payments must be tracked. The data is no longer ______ for the purpose.",
+    "choices": [
+      "adequate",
+      "excessive",
+      "accurate",
+      "anonymous"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "adequate",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A city council collected residents' data for waste collection. A new law requires the council to use it to organise flood warnings in the public interest. Which statement is correct?",
+    "choices": [
+      "A clear legal provision can permit the new purpose.",
+      "The new use is allowed only if the council deletes the data first.",
+      "The new use needs the consent of every resident in every case.",
+      "The new use is banned, because the council can never change a purpose."
+    ],
+    "answer_key": 0,
+    "detailed_answer": "A clear legal provision can permit the new purpose.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A tax authority gives fully anonymised, aggregated income data to the national statistics office for reports on poverty. Which statement is correct?",
+    "choices": [
+      "The statistical use is incompatible, because tax data is only for taxes.",
+      "The statistical use is compatible only if the data is first made public.",
+      "The statistical use is deemed compatible, especially with anonymisation as a safeguard.",
+      "The statistical use needs the consent of each taxpayer in every case."
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The statistical use is deemed compatible, especially with anonymisation as a safeguard.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "Which term describes the rule that nothing should be collected on the off-chance that it may be useful?",
+    "choices": [
+      "accurate",
+      "relevant",
+      "adequate",
+      "limited"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "limited",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "Before a new project, a team lists the compatibility factors. The factor that asks whether the data is particularly sensitive is the ______ of the data.",
+    "choices": [
+      "source",
+      "nature",
+      "volume",
+      "age"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "nature",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "Which statement about purpose limitation is INCORRECT?",
+    "choices": [
+      "Purposes must be specified, explicit and legitimate.",
+      "Archiving, research and statistics are not considered incompatible, with safeguards.",
+      "Further processing must not be incompatible with the original purpose.",
+      "It forbids any reuse of data for archiving, research or statistics in all circumstances."
+    ],
+    "answer_key": 3,
+    "detailed_answer": "It forbids any reuse of data for archiving, research or statistics in all circumstances.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A hospital's archiving of anonymised records is allowed provided safeguards such as ______ are applied.",
+    "choices": [
+      "publication",
+      "duplication",
+      "anonymisation",
+      "sale"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "anonymisation",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A firm applies encryption and pseudonymisation when reusing customer data for statistical analysis. These measures are ______ that help show a new purpose is compatible.",
+    "choices": [
+      "licences",
+      "safeguards",
+      "invoices",
+      "penalties"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "safeguards",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A newsletter sign-up form asks for email, birthday, home address and employer. What is the best corrective action?",
+    "choices": [
+      "Keep all four fields, but label the extra ones as optional and store them anyway.",
+      "Keep all four fields so the marketing team can segment the audience later.",
+      "Keep all four fields, because each one is stored securely.",
+      "Keep only the email, since the other fields are not needed to send the newsletter."
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Keep only the email, since the other fields are not needed to send the newsletter.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A university anonymises student data and obtains ethics approval before using it for research. Which statement is INCORRECT?",
+    "choices": [
+      "Research purposes are not considered incompatible with the original purpose.",
+      "Anonymisation is an appropriate safeguard in this situation.",
+      "Research use is deemed compatible even if no safeguards are applied.",
+      "Ethics approval supports the responsible handling of the data."
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Research use is deemed compatible even if no safeguards are applied.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "Personal data must be collected for specified, explicit and ______ purposes.",
+    "choices": [
+      "optional",
+      "temporary",
+      "legitimate",
+      "commercial"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "legitimate",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A system holds the hobbies, religion and income of every customer 'just in case'. Such data is both irrelevant and ______.",
+    "choices": [
+      "limited",
+      "accurate",
+      "adequate",
+      "excessive"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "excessive",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A bakery's order form asks for name, phone number and pickup time. Which statement is INCORRECT?",
+    "choices": [
+      "The bakery should also collect home addresses, to be safe.",
+      "The pickup time is relevant to the purpose.",
+      "Collecting only what is necessary reflects data minimisation.",
+      "The name and phone number support handling the order."
+    ],
+    "answer_key": 0,
+    "detailed_answer": "The bakery should also collect home addresses, to be safe.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A bank assesses whether a new use of customer data is incompatible. Which statement is INCORRECT?",
+    "choices": [
+      "A new purpose is incompatible only if it meets all three descriptions at once.",
+      "A new purpose is likely incompatible if the data subject would not expect it.",
+      "A new purpose is likely incompatible if it is very different from the original.",
+      "A new purpose is likely incompatible if it has an unjustified impact."
+    ],
+    "answer_key": 0,
+    "detailed_answer": "A new purpose is incompatible only if it meets all three descriptions at once.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A ride-hailing app records location only while a ride is in progress. Which statement is INCORRECT?",
+    "choices": [
+      "Limiting collection to the ride period reflects data minimisation.",
+      "The app satisfies data minimisation only if it also stores past locations for future features.",
+      "Collecting location during the ride is linked to the purpose.",
+      "Location outside the ride would need its own justification."
+    ],
+    "answer_key": 1,
+    "detailed_answer": "The app satisfies data minimisation only if it also stores past locations for future features.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A research team wants to reuse participants' data for further public-interest research without any safeguards. Which statement is correct?",
+    "choices": [
+      "The presumption of compatibility still requires appropriate safeguards such as pseudonymisation or anonymisation.",
+      "The presumption of compatibility applies only to commercial research.",
+      "The presumption of compatibility removes the need for any safeguards.",
+      "The presumption of compatibility applies only if the data is made public."
+    ],
+    "answer_key": 0,
+    "detailed_answer": "The presumption of compatibility still requires appropriate safeguards such as pseudonymisation or anonymisation.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A start-up collects employees' shoe size, religion and hobbies just in case. Which statement is INCORRECT?",
+    "choices": [
+      "Irrelevant fields should not be collected at all.",
+      "Each field should have a link to a stated purpose.",
+      "Collecting on the off-chance is acceptable if the data might be useful someday.",
+      "Data collected on the off-chance is likely excessive."
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Collecting on the off-chance is acceptable if the data might be useful someday.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "Processing must be proportionate and must not ______ interfere with the interests, rights and freedoms of the data subject.",
+    "choices": [
+      "disproportionately",
+      "openly",
+      "lawfully",
+      "rarely"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "disproportionately",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A founder says 'we may need this data someday'. As a reason for collecting more data, that argument is ______.",
+    "choices": [
+      "sufficient",
+      "insufficient",
+      "required",
+      "lawful"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "insufficient",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A shop states its purpose to customers in clear terms at the start. This helps make the purpose ______.",
+    "choices": [
+      "temporary",
+      "explicit",
+      "pseudonymised",
+      "accurate"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "explicit",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A hospital intake form collects too little data to treat patients safely. The data is ______ for the purpose.",
+    "choices": [
+      "anonymous",
+      "inadequate",
+      "excessive",
+      "irrelevant"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "inadequate",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A ride-hailing app collects phone numbers so that drivers can contact riders. It later wants to share the numbers with advertising partners. Which statement is correct?",
+    "choices": [
+      "Sharing is allowed because advertising is always compatible with contacting riders.",
+      "Sharing is automatically allowed because riders gave the numbers to the app.",
+      "Sharing is allowed if the advertisers promise not to call riders at night.",
+      "Sharing with advertisers is a new purpose that needs a justification such as compatibility or specific consent."
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Sharing with advertisers is a new purpose that needs a justification such as compatibility or specific consent.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "Which statement best describes data minimisation?",
+    "choices": [
+      "Personal data should be encrypted whenever it is stored.",
+      "Personal data should be adequate, relevant and limited to what is necessary for the purpose.",
+      "Personal data should be deleted after exactly one year.",
+      "Personal data should be as accurate as is technically possible."
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Personal data should be adequate, relevant and limited to what is necessary for the purpose.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A delivery app switches off location collection when the app is closed. Collecting location only when needed keeps data ______.",
+    "choices": [
+      "limited",
+      "unlimited",
+      "permanent",
+      "inaccurate"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "limited",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A fitness app collected health data for 'fitness tracking' and sold the database to a pharmaceutical company. Which statement is INCORRECT?",
+    "choices": [
+      "Specific consent could have made the new purpose permissible.",
+      "Users were never asked to consent to the new purpose.",
+      "Because the original consent covered fitness tracking, the sale was automatically compatible.",
+      "Pharmaceutical research is a new purpose for the data."
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Because the original consent covered fitness tracking, the sale was automatically compatible.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "Which statement about data minimisation is INCORRECT?",
+    "choices": [
+      "Data should not be collected just in case.",
+      "Each field should be justified by the purpose.",
+      "Data must be adequate, relevant and limited.",
+      "A controller satisfies it by collecting maximum data now and deleting it later."
+    ],
+    "answer_key": 3,
+    "detailed_answer": "A controller satisfies it by collecting maximum data now and deleting it later.",
+    "source": "gdpr_principles_quiz_02.json"
+  },
+  {
+    "question_text": "A mailing firm sent a retailer's newsletter exactly as instructed. The retailer had no legal basis for the list. Who is liable for the unlawful processing?",
+    "choices": [
+      "Neither of them, as no fine was imposed",
+      "The retailer, as controller",
+      "The recipients who opened the e-mail",
+      "The mailing firm, as processor"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "The retailer, as controller",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A start-up with €5 million turnover begins large-scale health processing without a DPIA. What is the maximum fine?",
+    "choices": [
+      "€20 million",
+      "€100,000",
+      "€200,000",
+      "€10 million"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "€10 million",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A retailer finds a breach, notifies the authority within 72 hours, warns customers and resets passwords. How will this likely affect the fine?",
+    "choices": [
+      "It has no effect on the fine",
+      "It tends to reduce the fine",
+      "It increases the fine, as it admits fault",
+      "It cancels the fine automatically"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "It tends to reduce the fine",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "After a cyberattack, a controller says criminals, not the company, caused the damage. When is it exempt from liability?",
+    "choices": [
+      "If it proves it was not in any way responsible",
+      "If the data subject cannot prove who the hackers were",
+      "Only if the hackers are identified and convicted",
+      "Always, because a crime breaks the causal link"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "If it proves it was not in any way responsible",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A controller argues that a claimant's damage is too minor to be compensated. What did the CJEU decide?",
+    "choices": [
+      "Only damage above €1,000 is compensated",
+      "There is no threshold of seriousness",
+      "Only serious damage is compensated",
+      "Minor damage is left to national law"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "There is no threshold of seriousness",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A German consumer association sues Meta over its App Center without any user mandate. According to C-319/20, when is this possible?",
+    "choices": [
+      "Never, because a mandate is always required",
+      "Only if the authority has fined Meta first",
+      "Only if each affected user later agrees",
+      "When national law allows such actions"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "When national law allows such actions",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A data subject wants to challenge a decision of the French authority that rejected her complaint. Which courts are competent?",
+    "choices": [
+      "Only the General Court of the European Union",
+      "Any court of her choice anywhere in the EU",
+      "The courts of the State where the controller has its head office",
+      "The courts of France, where the authority is established"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "The courts of France, where the authority is established",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "Marco complained to the Italian authority in January. By late April he has received no information at all. What can he do?",
+    "choices": [
+      "Bring a court action against the authority itself",
+      "Ask the EDPB to take over and decide his complaint",
+      "Nothing until the authority closes the file",
+      "Complain to the European Ombudsman only"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Bring a court action against the authority itself",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A data subject has a complaint pending before the Hungarian authority and also sues the controller in a Hungarian court on the same facts. Is this allowed?",
+    "choices": [
+      "No, the court must wait for the authority",
+      "Yes, both remedies can run in parallel",
+      "No, he must withdraw the complaint first",
+      "Yes, but only with the authority's approval"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Yes, both remedies can run in parallel",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A student wants to complain to his national data protection authority about a gym that ignored his erasure request. The gym says he must first pay a filing fee. What is the correct position?",
+    "choices": [
+      "Handling the complaint is free of charge for him",
+      "He must pay a small fee set by the authority",
+      "He must first sue the gym in a national court",
+      "He must first ask the gym to pay the fee"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Handling the complaint is free of charge for him",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A court sets compensation for a disclosed medical file. Which approach is correct under Art. 82 and C-741/21?",
+    "choices": [
+      "Repair the whole harm, without adding a penalty",
+      "Increase the amount because the breach was serious",
+      "Award a symbolic euro whatever the harm",
+      "Add an extra amount to punish the clinic"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Repair the whole harm, without adding a penalty",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "In March 2023 the Italian Garante acted against OpenAI's ChatGPT. Which corrective power did it use?",
+    "choices": [
+      "A criminal conviction of its managers",
+      "A permanent ban on the service",
+      "A €1.2 billion administrative fine",
+      "A temporary limitation on processing"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "A temporary limitation on processing",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A hospital in Lisbon processed a patient's data unlawfully. Before the patient can go to court, what must she do?",
+    "choices": [
+      "First obtain a mandate from a consumer body",
+      "First complain to the supervisory authority",
+      "Nothing; she can go to court directly",
+      "First ask the EDPB for an opinion"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Nothing; she can go to court directly",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "Schrems II (C-311/18) started with a complaint against Facebook in Ireland. What did the CJEU do with the EU-US Privacy Shield?",
+    "choices": [
+      "It suspended it for one year",
+      "It declared it invalid",
+      "It referred it to the Commission",
+      "It confirmed it as valid"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "It declared it invalid",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "An NGO acts under Art. 80(2) without any mandate from data subjects. Which claim can it NOT bring in that capacity?",
+    "choices": [
+      "A claim for compensation for the users",
+      "An action against the controller in court",
+      "A complaint to a supervisory authority",
+      "An action against the authority's decision"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "A claim for compensation for the users",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A Polish user complains to the Polish authority about a social network whose EU main establishment is in Ireland. Which authority will normally lead the investigation?",
+    "choices": [
+      "The Irish authority, as lead supervisory authority",
+      "The European Commission, as guardian of the Treaties",
+      "The Court of Justice of the EU, as final arbiter",
+      "The Polish authority, because it received the complaint"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "The Irish authority, as lead supervisory authority",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "In 2023 the Irish DPC fined Meta €1.2 billion over Facebook data transfers to the US. What else did it order?",
+    "choices": [
+      "To close Facebook in the EU",
+      "To pay compensation to all users",
+      "To appoint a new DPO in each State",
+      "To suspend the transfers to the US"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "To suspend the transfers to the US",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "In a preliminary ruling procedure, what may the CJEU rule on?",
+    "choices": [
+      "The facts of the national dispute",
+      "The validity of national data protection legislation",
+      "The interpretation and validity of EU law",
+      "The amount of compensation owed"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The interpretation and validity of EU law",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A trainee at an EU agency wants to complain that the agency kept her data unlawfully. To which body should she complain first?",
+    "choices": [
+      "The European Data Protection Board",
+      "The authority of the agency's host State",
+      "The European Data Protection Supervisor",
+      "The European Commission's legal service"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The European Data Protection Supervisor",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "Lucía lives in Madrid. A US social network with its EU establishment in Dublin processed her data unlawfully. Where may she sue it under Art. 79?",
+    "choices": [
+      "Only in the United States",
+      "In Spain or in Ireland",
+      "Only before the Court of Justice",
+      "Only in Ireland"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "In Spain or in Ireland",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A company kept a customer's data too long. The customer sues but proves no harm. What follows?",
+    "choices": [
+      "Automatic compensation of at least €500",
+      "An order to pay the customer's legal fees only",
+      "Compensation equal to the profit made",
+      "No compensation, though a fine remains possible"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "No compensation, though a fine remains possible",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "During a GDPR damages case, the claimant insists that the Austrian court ask the CJEU a question. Who decides whether a reference is made?",
+    "choices": [
+      "The Court of Justice on its own motion",
+      "The national court hearing the case",
+      "The supervisory authority involved",
+      "The claimant, by filing a request"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "The national court hearing the case",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A Spanish retailer is fined €200,000 by the Spanish authority for unlawful CCTV and considers the fine excessive. Which statement is correct?",
+    "choices": [
+      "It has no remedy, as only data subjects may appeal",
+      "It may challenge the decision before Spanish courts",
+      "It must appeal to the EDPB within 30 days",
+      "It must appeal directly to the Court of Justice"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "It may challenge the decision before Spanish courts",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "After receiving a complaint, a supervisory authority must keep the complainant informed. What must it tell the complainant?",
+    "choices": [
+      "Nothing, because the case is confidential",
+      "Only whether the controller admitted the breach",
+      "Only the amount of any fine that is imposed",
+      "The progress and the outcome of the complaint"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "The progress and the outcome of the complaint",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "An online shop stored card data unencrypted; hackers stole it and a customer lost €900. What type of damage is the €900?",
+    "choices": [
+      "Hypothetical damage",
+      "Punitive damage",
+      "Material damage",
+      "Non-material damage"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Material damage",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A cloud provider was instructed by a hospital to delete old files but kept them; they later leaked. Is the processor liable under Art. 82(2)?",
+    "choices": [
+      "No, because the hospital chose the provider",
+      "No, only controllers are ever liable",
+      "Yes, but only if it profited from the data",
+      "Yes, it acted contrary to lawful instructions"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Yes, it acted contrary to lawful instructions",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A Belgian resident wants to sue the Dutch tax administration, which processed her data while exercising its public powers. Where must she bring the action?",
+    "choices": [
+      "Before the Belgian courts, where she lives",
+      "Only before the European Court of Human Rights",
+      "Only before the Dutch courts",
+      "Before either Belgian or Dutch courts"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Only before the Dutch courts",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "After hackers published files of the Bulgarian tax agency, a taxpayer with no financial loss fears identity fraud. Following C-340/21, can this fear be compensated?",
+    "choices": [
+      "No, only financial losses count",
+      "Yes, automatically for every taxpayer",
+      "Yes, if the fear is well-founded",
+      "No, unless the data were misused"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Yes, if the fear is well-founded",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "Two hundred users of a streaming service sign mandates allowing a privacy NGO to act for them. Which condition must the NGO meet under Art. 80(1)?",
+    "choices": [
+      "Be approved by the European Commission",
+      "Be a law firm registered in each Member State",
+      "Represent at least 1,000 data subjects",
+      "Be non-profit and active in data protection"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Be non-profit and active in data protection",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "According to Österreichische Post (C-300/21), what must a claimant show to obtain compensation under Art. 82?",
+    "choices": [
+      "An infringement, damage and a causal link",
+      "Intentional misconduct by the controller",
+      "Damage of a certain level of seriousness",
+      "Only an infringement of the GDPR"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "An infringement, damage and a causal link",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A hospital and its IT provider both contributed to a breach. The patient claims the full €10,000 from the hospital only. Is this possible?",
+    "choices": [
+      "Yes, each is liable for the entire damage",
+      "Yes, but only for half of the amount",
+      "No, she can only sue the IT provider",
+      "No, she must split the claim between them"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Yes, each is liable for the entire damage",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A hospital paid a patient €10,000 for a breach mainly caused by its processor's unpatched server. What can the hospital do next?",
+    "choices": [
+      "Nothing, as payment ends the matter",
+      "Ask the patient to return part of the money",
+      "Ask the authority to fine the processor instead of paying",
+      "Claim back the processor's share of responsibility"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Claim back the processor's share of responsibility",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "Following the CJEU judgment in SCHUFA (C-26/22 and C-64/22), how should a supervisory authority's decision on a complaint be treated?",
+    "choices": [
+      "As an opinion that the controller may ignore",
+      "As a mere petition that national courts cannot review",
+      "As a binding decision subject to full judicial review",
+      "As a final decision that no court may change"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "As a binding decision subject to full judicial review",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "Danish subsidiary ILVA is fined. According to C-383/23, whose turnover sets the maximum fine?",
+    "choices": [
+      "Only the parent's EU business",
+      "The whole group it belongs to",
+      "Only the sales in Denmark",
+      "Only the Danish subsidiary"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "The whole group it belongs to",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "Which of the following is an example of non-material damage?",
+    "choices": [
+      "A higher loan rate due to wrong data",
+      "Distress after intimate data are disclosed",
+      "Losing a job after an unlawful disclosure",
+      "Money stolen after a data breach"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Distress after intimate data are disclosed",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "Under Deutsche Wohnen (C-807/21), when may a company be fined under Art. 83?",
+    "choices": [
+      "Only when the company has profited from it",
+      "Only when a manager is identified as responsible",
+      "When the infringement was intentional or negligent",
+      "Whenever an infringement occurred, even without fault"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "When the infringement was intentional or negligent",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "Anna lives in Vienna, works in Bratislava, and believes a German online shop misused her data in Germany. Where may she lodge a complaint under Art. 77 GDPR?",
+    "choices": [
+      "With the authority in Austria, Slovakia or Germany",
+      "Only with the German authority, where the shop is based",
+      "Only with the European Data Protection Board",
+      "Only with the Austrian authority, where she lives"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "With the authority in Austria, Slovakia or Germany",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "An official of the European Commission unlawfully discloses staff health records. Which rules govern this processing?",
+    "choices": [
+      "The national law of Belgium",
+      "Regulation (EU) 2018/1725",
+      "Directive (EU) 2016/680",
+      "The GDPR, Regulation (EU) 2016/679"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Regulation (EU) 2018/1725",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A group with €2 billion worldwide turnover processes data on invalid consent. What is the maximum administrative fine?",
+    "choices": [
+      "€20 million",
+      "€10 million",
+      "€80 million",
+      "€40 million"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "€80 million",
+    "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "A shop sent a customer's documents to the wrong person, who never opened them. The customer claims damages for a purely hypothetical risk of misuse. Following C-687/21, what is the likely result?",
+    "choices": [
+      "No compensation for a purely hypothetical risk",
+      "Full compensation, as any risk of misuse is enough",
+      "A fine paid to the customer by the shop",
+      "Compensation equal to a fixed tariff"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "No compensation for a purely hypothetical risk",
+    "source": "gdpr_remedies_40_questions.json"
+  }
+]
