@@ -1438,5 +1438,365 @@
     "answer_key": 0,
     "detailed_answer": "No compensation for a purely hypothetical risk",
     "source": "gdpr_remedies_40_questions.json"
+  },
+  {
+    "question_text": "1. Why are employees often treated as vulnerable data subjects in a DPIA?",
+    "choices": [
+      "There is an imbalance of power with the employer",
+      "Their personal data are always special category data",
+      "They usually process data on behalf of customers",
+      "They cannot exercise any data protection rights at work"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "There is an imbalance of power with the employer",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "2. According to good practice, how should prior consultation with the authority be viewed?",
+    "choices": [
+      "As a way to transfer legal liability to the authority",
+      "As a routine step that must follow every completed DPIA",
+      "As an exception, used when redesign cannot reduce risk",
+      "As a substitute for carrying out a DPIA internally"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "As an exception, used when redesign cannot reduce risk",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "3. When can a controller rely on an existing DPIA instead of carrying out a new one?",
+    "choices": [
+      "When the earlier DPIA found that the risk was high",
+      "When the new operation uses a completely different technology",
+      "When a similar operation with similar risks was assessed",
+      "When the DPO was not involved in the earlier assessment"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "When a similar operation with similar risks was assessed",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "4. How is the level of a risk usually determined in a DPIA?",
+    "choices": [
+      "By counting the number of data fields that are used",
+      "By the cost of the measures needed to address it",
+      "By the number of staff working on the project",
+      "By combining its likelihood and its severity"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "By combining its likelihood and its severity",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "5. Why is a DPIA described as a 'living' document?",
+    "choices": [
+      "It is rewritten each time a new employee joins",
+      "It must be published online for public comment",
+      "It must be reviewed whenever the risks change",
+      "It expires automatically after a fixed period"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "It must be reviewed whenever the risks change",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "6. When should a controller seek the views of data subjects in a DPIA?",
+    "choices": [
+      "Only after the processing has already started",
+      "Where appropriate, for example through a survey",
+      "Never, because a DPIA is a confidential document",
+      "Only when the supervisory authority orders it"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Where appropriate, for example through a survey",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "7. A running app makes all runs private by default and lets users choose to share them. Which principle does this apply?",
+    "choices": [
+      "The right to data portability",
+      "Data protection by default",
+      "Storage limitation",
+      "Lawfulness based on contract"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Data protection by default",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "8. Which processing falls under 'automated evaluation with legal or similarly significant effects'?",
+    "choices": [
+      "A visitor log kept at the reception of a small office",
+      "A credit-scoring system that automatically rejects loans",
+      "A payroll system that pays fixed salaries every month",
+      "A newsletter sent to customers who have subscribed to it"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "A credit-scoring system that automatically rejects loans",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "9. How should a risk be written in a DPIA?",
+    "choices": [
+      "As the legal basis relied on for the processing",
+      "As a list of the IT systems involved in the project",
+      "As an event, its source and its impact on people",
+      "As a cost estimate of possible losses for the company"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "As an event, its source and its impact on people",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "10. After mitigation, all residual risks are low or medium. What is the appropriate next step?",
+    "choices": [
+      "Repeat the screening step from the very beginning",
+      "Accept them, record the decision and monitor",
+      "Stop the project, as some risk still remains",
+      "Consult the authority before starting the processing"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Accept them, record the decision and monitor",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "11. What should every mitigation measure in a DPIA be linked to?",
+    "choices": [
+      "A supplier and a software licence",
+      "A marketing goal and a budget line",
+      "A data subject and their consent",
+      "A risk, an owner and a deadline"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "A risk, an owner and a deadline",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "12. Which is an example of systematic monitoring of a publicly accessible area on a large scale?",
+    "choices": [
+      "CCTV covering every station of a city's metro system",
+      "A school storing its pupils' exam results on a server",
+      "A single camera inside a manager's private office",
+      "A shop keeping paper receipts of its daily sales"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "CCTV covering every station of a city's metro system",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "13. Which event should trigger a review of an existing DPIA?",
+    "choices": [
+      "A new purpose for the same personal data",
+      "A new receptionist joining the company",
+      "A routine increase in the office rent",
+      "A change of the company's logo and colours"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "A new purpose for the same personal data",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "14. Who is legally responsible for ensuring that a DPIA is carried out?",
+    "choices": [
+      "The data protection officer",
+      "The controller",
+      "The supervisory authority",
+      "The processor"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "The controller",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "15. Constant tracking leads employees to avoid attending a union meeting. Which type of harm is this?",
+    "choices": [
+      "Material harm, such as a financial loss",
+      "Physical harm, such as stalking or injury",
+      "No harm, since no data were disclosed",
+      "Loss of rights, such as a chilling effect"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Loss of rights, such as a chilling effect",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "16. When should a DPIA be carried out?",
+    "choices": [
+      "Only when the supervisory authority formally requests one",
+      "After launch, once real user data are available",
+      "Before the processing begins, at the design stage",
+      "Only after a personal data breach has occurred"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Before the processing begins, at the design stage",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "17. Why does a single doctor processing her own patients' health data usually not need a DPIA?",
+    "choices": [
+      "Patients always give explicit consent to their doctor",
+      "Doctors are entirely exempt from the GDPR's obligations",
+      "The processing is not carried out on a large scale",
+      "Health data are not treated as sensitive under the GDPR"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The processing is not carried out on a large scale",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "18. A controller screens a new project and concludes that no DPIA is needed. What is good practice?",
+    "choices": [
+      "Delete the screening notes to avoid any later liability",
+      "Notify the supervisory authority that no DPIA will be done",
+      "Record the screening decision and the reasons for it",
+      "Ask every data subject to approve the screening decision"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Record the screening decision and the reasons for it",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "19. According to the EDPB rule of thumb, when is a DPIA required in most cases?",
+    "choices": [
+      "Whenever the controller uses more than one processor",
+      "Only when special categories of data are processed",
+      "Only when all nine criteria are met at the same time",
+      "When two or more of the nine criteria are met"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "When two or more of the nine criteria are met",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "20. What is the main focus of a DPIA?",
+    "choices": [
+      "Financial and reputational risks to the controller",
+      "Security risks to the organisation's IT infrastructure",
+      "Risks to the rights and freedoms of individuals",
+      "Commercial risks of sharing data with business partners"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Risks to the rights and freedoms of individuals",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "21. What is the processor's role in a controller's DPIA?",
+    "choices": [
+      "It must carry out the whole DPIA on its own",
+      "It must assist the controller with information",
+      "It must sign off the DPIA instead of management",
+      "It has no role, as a DPIA is purely internal"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "It must assist the controller with information",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "22. Which task belongs to the 'description of the processing' step?",
+    "choices": [
+      "Sending the DPIA to the supervisory authority",
+      "Mapping data flows from collection to deletion",
+      "Choosing encryption and access-control measures",
+      "Scoring each risk for likelihood and severity"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Mapping data flows from collection to deletion",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "23. During the necessity step, a team asks whether every data field collected is really needed. Which principle is it applying?",
+    "choices": [
+      "Data minimisation",
+      "Accountability",
+      "Integrity and confidentiality",
+      "Storage limitation"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Data minimisation",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "24. What is the key question in the necessity and proportionality step?",
+    "choices": [
+      "How much will the processing cost the company each year?",
+      "Will the processing increase the company's overall revenue?",
+      "Which cloud provider offers the lowest price for hosting?",
+      "Could the purpose be achieved in a less intrusive way?"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Could the purpose be achieved in a less intrusive way?",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "25. What is the main difference between a DPIA and a transfer impact assessment (TIA)?",
+    "choices": [
+      "A TIA is required only for fully automated decisions",
+      "A TIA examines protection in the destination country",
+      "A TIA replaces the DPIA for all cloud-based services",
+      "A TIA measures risks to the company's own information assets"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "A TIA examines protection in the destination country",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "26. Who should formally decide on and sign off a DPIA?",
+    "choices": [
+      "The processor that hosts the personal data",
+      "Senior management of the controller",
+      "The IT team that built the system itself",
+      "The DPO, acting on behalf of the authority"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Senior management of the controller",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "27. The three cases listed in Art. 35(3) GDPR are best described as:",
+    "choices": [
+      "Cases in which a DPIA is optional but recommended",
+      "Examples, not a complete list of high-risk cases",
+      "The only cases in which a DPIA is ever required",
+      "Cases in which prior consultation is always required"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Examples, not a complete list of high-risk cases",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "28. Which of the following can be a risk source in a DPIA?",
+    "choices": [
+      "Only natural disasters such as floods or fires",
+      "Only external hackers who attack the system",
+      "The controller itself, e.g. through function creep",
+      "Only processors located outside the European Union"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The controller itself, e.g. through function creep",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "29. After measures are applied, a high residual risk remains and cannot be reduced. What must the controller do?",
+    "choices": [
+      "Consult the supervisory authority before processing",
+      "Start processing and monitor the results very closely",
+      "Ask the processor to formally accept the remaining risk",
+      "Inform the users about the risk after the service launches"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Consult the supervisory authority before processing",
+    "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "30. Which situation meets the EDPB criterion of 'matching or combining datasets'?",
+    "choices": [
+      "Sending a single dataset to an EU-based processor",
+      "Merging loyalty-card data with data bought from a broker",
+      "Deleting old records at the end of the retention period",
+      "Storing the same customer database in two separate backup copies"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Merging loyalty-card data with data bought from a broker",
+    "source": "gdpr_dpia_quiz.json"
   }
 ]
