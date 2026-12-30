@@ -1798,5 +1798,665 @@
     "answer_key": 1,
     "detailed_answer": "Merging loyalty-card data with data bought from a broker",
     "source": "gdpr_dpia_quiz.json"
+  },
+  {
+    "question_text": "During an impact assessment the data protection officer advises against the project. Who takes the final decision?",
+    "choices": [
+      "The data protection officer, whose advice is legally binding",
+      "The people affected, by means of a majority vote",
+      "The controller’s management, which records its reasons",
+      "The IT department, since it will have to operate the system"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The controller’s management, which records its reasons",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A hotel guest is found unconscious. The receptionist looks for a contact in the guest’s booking and telephones his wife so that the doctors can learn at once about his illnesses and medicines. The guest later complains about this disclosure. Which argument BEST defends the hotel?",
+    "choices": [
+      "A husband and wife share all their personal data, so telling one of them about the other is never a disclosure",
+      "The guest had given his wife’s number himself, which counts as consent to any call for any reason",
+      "The hotel has a contract with the guest, which allows it to share his data with his relatives whenever it wishes",
+      "The disclosure was necessary to protect the life of a person who could not be asked for consent"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "The disclosure was necessary to protect the life of a person who could not be asked for consent",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A payment service checks transactions for fraud on the basis of its legitimate interests. A customer objects on grounds relating to his situation, but the service continues the checks. Which argument BEST defends the service?",
+    "choices": [
+      "Preventing fraud is a compelling ground which, on a documented assessment, outweighs this customer’s interests",
+      "The right to object exists only for advertising, so an objection to any other processing has no legal effect whatsoever",
+      "A customer who objects can simply close his account, which means that he has no real interest worth protecting",
+      "The checks are made by a computer and not by a person, so the customer’s privacy is not affected by them at all"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Preventing fraud is a compelling ground which, on a documented assessment, outweighs this customer’s interests",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A city transport authority reads the number plates of cars entering the centre in order to collect a congestion charge laid down in a statute. A driver argues that he never gave consent. Which argument BEST defends the authority?",
+    "choices": [
+      "The processing is necessary for a public task that is laid down by law, and data of paid journeys are quickly deleted",
+      "By driving into the centre the motorist has entered into a contract with the city and has accepted all of its conditions",
+      "Public authorities may process any data they regard as useful, because they always act in the general interest of citizens",
+      "Number plates are visible to everyone on the street, so reading them does not count as the processing of personal data"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "The processing is necessary for a public task that is laid down by law, and data of paid journeys are quickly deleted",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A video platform for children explains its data use in long legal sentences. Which requirement is missed most clearly?",
+    "choices": [
+      "Information must be translated into every EU language",
+      "Information must be signed by a lawyer before publication",
+      "Information must be delivered on paper to each child",
+      "Information must be intelligible for its audience"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Information must be intelligible for its audience",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A decision is “solely automated” when it is taken:",
+    "choices": [
+      "by a private company and not by the state",
+      "with the help of a computer in some way",
+      "without any meaningful human involvement",
+      "without the person having been informed beforehand"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "without any meaningful human involvement",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A research team replaces patients’ names by codes and keeps the key in a separate, locked system. Which statement is correct?",
+    "choices": [
+      "The data are still personal; the measure is a safeguard",
+      "The data are anonymous, so the team is free from the GDPR",
+      "The measure has no value, since the names could be restored",
+      "The data are personal only for persons outside the team"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "The data are still personal; the measure is a safeguard",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A company completes an impact assessment. After its measures, the remaining risk is medium. It launches the service without consulting the supervisory authority, and a journalist calls this unlawful. Which argument BEST defends the company?",
+    "choices": [
+      "Prior consultation is required only where a high risk remains after the measures, and the assessment shows that this is not so",
+      "The data protection officer has signed the assessment, and this signature replaces the opinion of the authority",
+      "The authority can read the company’s privacy notice on its website, and this has the same effect as a formal consultation",
+      "Consultation is purely voluntary, so a company may launch any service whatever level of risk its own impact assessment has shown"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Prior consultation is required only where a high risk remains after the measures, and the assessment shows that this is not so",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A firm respects all the rules, but it has no records, policies or documented decisions. Which principle does it breach?",
+    "choices": [
+      "Accountability, because it cannot demonstrate its compliance",
+      "None, because actual compliance is what the GDPR requires",
+      "Accuracy, because its files give an incomplete picture of the firm",
+      "Transparency, because the public has a right to see its internal records"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Accountability, because it cannot demonstrate its compliance",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "SCENARIO: ShopSense manages shopping centres in Austria. Sensors register the unique Wi-Fi address of every phone that passes and follow its route from shop to shop. At night, the system produces a map that shows only how many visitors were in each area per hour. The map is all that ShopSense needs to plan cleaning and security. The raw logs are nevertheless kept without any time limit, “in case they become useful”. QUESTION: Which statement about ShopSense’s two sets of data is correct?",
+    "choices": [
+      "The raw logs are personal data; the hourly totals are not",
+      "Neither is personal data, because no names are recorded at any stage",
+      "Both sets are personal data, because they come from the same sensors",
+      "The hourly totals are personal data; the raw logs are only technical data"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "The raw logs are personal data; the hourly totals are not",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "To cut costs, a Dutch company moves the monthly payroll of all its staff to a provider in a country without adequacy. It relies on the derogation for contracts with the employees. This is:",
+    "choices": [
+      "right, because an employment contract cannot exist without the payment of wages",
+      "wrong, because regular outsourcing is a business choice, not a necessity",
+      "wrong, because derogations may be used only by public authorities",
+      "right, because each employee will benefit from lower administrative costs"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "wrong, because regular outsourcing is a business choice, not a necessity",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "SCENARIO: MekongMart is an online marketplace based in Singapore. It has no office in Vietnam but serves many Vietnamese buyers and records which products each of them views and for how long. MekongMart also receives customer data from a German partner. The two companies have agreed to use the EU standard contractual clauses. QUESTION: MekongMart wants to add a clause saying that its duties to the individuals under the standard clauses “apply only if commercially reasonable”. This addition is:",
+    "choices": [
+      "not allowed, because it contradicts the protection given by the clauses",
+      "not allowed, because no extra clause of any kind may ever be added",
+      "allowed, if the German partner informs its customers of the change",
+      "allowed, because the parties are always free to change any part of their contract"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "not allowed, because it contradicts the protection given by the clauses",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "In a socialist rule-of-law state such as Vietnam, which document stands above all other legal documents?",
+    "choices": [
+      "The Penal Code",
+      "The Law on Enterprises",
+      "The Constitution",
+      "The Civil Code"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The Constitution",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A tenant asks a landlord to erase all data about unpaid rent, while the landlord is suing her for that rent. The landlord may:",
+    "choices": [
+      "keep the tenant’s complete file for as long as he likes",
+      "erase the data at once, since erasure requests must be followed",
+      "keep the data that are needed for the legal claim",
+      "keep the data only if the tenant gives her consent"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "keep the data that are needed for the legal claim",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A Danish clinic sends test results to a laboratory in Norway. Which statement is correct?",
+    "choices": [
+      "An adequacy decision is needed, because health data are involved",
+      "No transfer tool is needed, but ordinary GDPR rules apply",
+      "Standard clauses are needed, because Norway is not an EU member",
+      "The GDPR does not apply, because Norway is outside the EU"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "No transfer tool is needed, but ordinary GDPR rules apply",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A parish keeps a register of its members for its own religious activities and never passes it on. A former member says that such a register is illegal without written consent. Which argument BEST defends the parish?",
+    "choices": [
+      "A not-for-profit religious body may process data of its members and former members internally, with safeguards",
+      "Religious belief is a private matter and is therefore not one of the special categories of personal data",
+      "Religious organisations are not subject to the GDPR, because freedom of religion prevails over data protection in every case",
+      "Membership of a parish is known to the neighbours, so it has manifestly been made public by each member"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "A not-for-profit religious body may process data of its members and former members internally, with safeguards",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A Spanish company is a party to arbitration in a country without adequacy. It sends its foreign lawyers selected e-mails of two employees who were involved in the dispute. Which argument BEST supports the transfer?",
+    "choices": [
+      "Lawyers are bound by professional secrecy, so data sent to a law firm never count as an international transfer",
+      "Business e-mails belong to the company and do not contain any personal data about the employees who wrote them",
+      "A company may send its whole e-mail archive abroad, because legal disputes can arise at any moment",
+      "The e-mails are necessary to defend a specific legal claim, and only relevant documents were sent"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "The e-mails are necessary to defend a specific legal claim, and only relevant documents were sent",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "What must a company show in addition to having a genuine interest if it relies on “legitimate interests”?",
+    "choices": [
+      "That the processing is necessary and not overridden by people’s rights",
+      "That the people concerned have been offered some form of payment for it",
+      "That a supervisory authority has approved the interest in advance",
+      "That the interest is laid down in a law adopted by parliament"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "That the processing is necessary and not overridden by people’s rights",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "Which of the following can identify a person online even though it contains no name?",
+    "choices": [
+      "The device number of a mobile phone",
+      "The average age of a site’s users",
+      "The name of the company that runs a site",
+      "The total number of visits to a site"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "The device number of a mobile phone",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "SCENARIO: EduWatch supplies software for online examinations to a university in Ireland. The webcam records the student during the examination. In addition, a program converts the student’s face into a digital template and compares it with a stored template in order to confirm identity. The university has not yet decided whether to use the second function. QUESTION: How should the two functions be classified?",
+    "choices": [
+      "Both are biometric, because each of them captures an image of the student’s face",
+      "Only the face comparison involves biometric data used for identification",
+      "Neither is biometric, because the students are known to the university anyway",
+      "Only the webcam recording is biometric, because it lasts for the whole examination"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Only the face comparison involves biometric data used for identification",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A company buys an address list from a broker who had stolen it. The company did not know this and has a genuine interest in finding customers. Its use of the list is:",
+    "choices": [
+      "lawful, because the company has a legitimate interest and acted in good faith",
+      "unlawful, because a good purpose does not cure the illegal origin",
+      "lawful, because only the broker who stole the list broke the law",
+      "unlawful, because buying data from another company is prohibited"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "unlawful, because a good purpose does not cure the illegal origin",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "Which project is least likely to require a data protection impact assessment?",
+    "choices": [
+      "A railway company that films all its stations day and night with smart cameras",
+      "An online magazine that e-mails a daily summary to its subscribers",
+      "A bank that rejects loan applications automatically on the basis of a score",
+      "A hospital group that combines the genetic data of its patients"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "An online magazine that e-mails a daily summary to its subscribers",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A customer asks her bank by e-mail to change the family name on her account. The bank asks for an official document before making the change, and she complains of delay. Which argument BEST defends the bank?",
+    "choices": [
+      "A bank may refuse any request sent by e-mail, because the GDPR recognises only requests that are made in person",
+      "Accuracy is the customer’s own responsibility, so a bank is never obliged to change the data which it holds",
+      "The name is legally significant, so the bank may ask for proof and will act without undue delay once it receives it",
+      "The right to rectification covers only spelling mistakes made by the bank and not changes in a customer’s personal life"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The name is legally significant, so the bank may ask for proof and will act without undue delay once it receives it",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "SCENARIO: PicShare is a social network established in Belgium. Clara, now an adult, wants the photographs which she posted at the age of thirteen to be erased. PicShare had made the pictures public, and several partner sites have copied them. A consumer association has heard of many similar cases and wishes to take PicShare to court, although no user has asked it to do so. QUESTION: What must PicShare do if Clara’s request is justified?",
+    "choices": [
+      "Refuse, because Clara agreed to the terms of use at the age of thirteen",
+      "Erase the photographs only after all partner sites have done so",
+      "Hide the photographs from strangers but keep them visible for Clara’s own contacts",
+      "Erase the photographs and take reasonable steps to inform the partner sites"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Erase the photographs and take reasonable steps to inform the partner sites",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A manager says: “Data protection is only another word for IT security.” What is the best correction?",
+    "choices": [
+      "The two are the same, since a secure system is a lawful one",
+      "Data protection concerns only government bodies, not companies",
+      "IT security concerns people, while data protection concerns systems",
+      "Security is one part; people’s rights and lawful use also matter"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Security is one part; people’s rights and lawful use also matter",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "How does the reach of Vietnam’s law over foreign companies differ from that of the GDPR?",
+    "choices": [
+      "It applies only where the company’s servers are located in Vietnam",
+      "It copies the targeting test of the GDPR without any change",
+      "It looks at whose data are processed, without a targeting test",
+      "It applies only where the company has opened an office in Vietnam"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "It looks at whose data are processed, without a targeting test",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A bank wants to use data for a new purpose without new consent. Which question is most relevant to whether the new purpose is compatible?",
+    "choices": [
+      "Are the data stored in the same computer system as before?",
+      "Have other banks in the same country already begun to do the same?",
+      "Would customers expect this use, given why the data were collected?",
+      "Would the new use bring the bank a higher income than the original one?"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Would customers expect this use, given why the data were collected?",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A politician announces her party membership at a public rally. A data company then uses the information to build and sell a profile of her. Which view is the most accurate?",
+    "choices": [
+      "The use depends only on whether the company attended the rally itself",
+      "The use is free, since the information has lost its protection for good",
+      "The prohibition may be lifted, but a lawful basis is still needed",
+      "The use is prohibited, since political opinions may not be processed"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "The prohibition may be lifted, but a lawful basis is still needed",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A report on “anonymous” staff health states that, in a team of three people, one has diabetes. Why may this not be truly anonymous?",
+    "choices": [
+      "The word “diabetes” is in itself an identifier of a natural person",
+      "A report is anonymous only if every employee has agreed to it",
+      "Colleagues could work out who the person is by reasonable means",
+      "Health data cannot be made anonymous by technical means"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Colleagues could work out who the person is by reasonable means",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "Which example shows indirect identification?",
+    "choices": [
+      "“Mr Karl Berg, born in Vienna” in a hospital file",
+      "“The mayor’s youngest son” in a report on a small town",
+      "A passport photograph placed next to its owner’s name",
+      "“More than half of our customers prefer cash” in a survey"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "“The mayor’s youngest son” in a report on a small town",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A retailer discovers a breach, reports it itself, warns customers at once, resets passwords and cooperates fully. The authority is considering a very high fine. Which argument BEST supports a lower fine?",
+    "choices": [
+      "The customers have changed their passwords, so the breach must be treated as if it had never occurred at all",
+      "Fines may be imposed only where customers have proved before a court that they lost money",
+      "Self-reporting, rapid mitigation and cooperation are factors which the authority must take into account",
+      "A company that reports its own breach is protected by law from any kind of fine or corrective order"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Self-reporting, rapid mitigation and cooperation are factors which the authority must take into account",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A Vietnamese website states: “If you do not reply, we will assume that you agree.” Under Vietnamese law this is:",
+    "choices": [
+      "invalid, because consent must always be given on paper",
+      "valid, if the message was sent to the correct address",
+      "invalid, because silence does not amount to consent",
+      "valid, if the data concerned are only basic data"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "invalid, because silence does not amount to consent",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A subsidiary with a small turnover breaks the GDPR. Its parent group is very large. Why may the maximum fine be calculated on the group’s turnover?",
+    "choices": [
+      "A parent company is presumed to have ordered the breach itself",
+      "“Undertaking” means the whole economic unit, as in competition law",
+      "The turnover of the group replaces the need to prove any infringement",
+      "A subsidiary has no legal personality and therefore cannot be fined"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "“Undertaking” means the whole economic unit, as in competition law",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "SCENARIO: EduWatch supplies software for online examinations to a university in Ireland. The webcam records the student during the examination. In addition, a program converts the student’s face into a digital template and compares it with a stored template in order to confirm identity. The university has not yet decided whether to use the second function. QUESTION: In the necessity part of the impact assessment, which question matters most?",
+    "choices": [
+      "Do other universities already use the software?",
+      "Is the software cheaper than its competitors?",
+      "Would a less intrusive check be sufficient?",
+      "Would the software make staff more productive?"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Would a less intrusive check be sufficient?",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "SCENARIO: MekongMart is an online marketplace based in Singapore. It has no office in Vietnam but serves many Vietnamese buyers and records which products each of them views and for how long. MekongMart also receives customer data from a German partner. The two companies have agreed to use the EU standard contractual clauses. QUESTION: How is the tracking of individual buyers’ viewing behaviour classified under the two systems?",
+    "choices": [
+      "Sensitive data under both systems, because all tracking is a special category",
+      "Not personal data under either system, because it concerns products and not people",
+      "Sensitive data in Vietnam, but usually ordinary personal data under the GDPR",
+      "Ordinary data in Vietnam, but a special category of data under the GDPR"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Sensitive data in Vietnam, but usually ordinary personal data under the GDPR",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A developer builds an app for a bank and later shows real customer records from the project to other clients, although the agreement forbade this. Which legal risk is illustrated most directly?",
+    "choices": [
+      "Strategic risk, because a new law has changed the business model",
+      "No legal risk, because the developer already had access to the records",
+      "Intellectual property risk, because the source code of the app was copied",
+      "Contractual risk, because agreed limits on data use were ignored"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Contractual risk, because agreed limits on data use were ignored",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "SCENARIO: ShopSense manages shopping centres in Austria. Sensors register the unique Wi-Fi address of every phone that passes and follow its route from shop to shop. At night, the system produces a map that shows only how many visitors were in each area per hour. The map is all that ShopSense needs to plan cleaning and security. The raw logs are nevertheless kept without any time limit, “in case they become useful”. QUESTION: What is the best legal objection to keeping the raw logs?",
+    "choices": [
+      "The purpose is met by the map, so the logs should be erased or anonymised",
+      "The logs may be kept only if they are first transferred to a public archive",
+      "The logs are lawful, since a shopping centre is a private place",
+      "The logs may be kept without limit, provided that they are encrypted and locked away"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "The purpose is met by the map, so the logs should be erased or anonymised",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "SCENARIO: PicShare is a social network established in Belgium. Clara, now an adult, wants the photographs which she posted at the age of thirteen to be erased. PicShare had made the pictures public, and several partner sites have copied them. A consumer association has heard of many similar cases and wishes to take PicShare to court, although no user has asked it to do so. QUESTION: Can the consumer association sue PicShare without a mandate from the users?",
+    "choices": [
+      "No, court action is reserved for the data subjects themselves in every case",
+      "Yes, any association may do so in all Member States and claim full damages",
+      "Only if the supervisory authority has first given its written permission",
+      "Only if national law allows it, and not to claim damages for the users"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Only if national law allows it, and not to claim damages for the users",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "What is the main function of compensation under the GDPR?",
+    "choices": [
+      "To make good the damage that was suffered",
+      "To punish the controller as severely as possible",
+      "To replace the fines imposed by the authority",
+      "To finance the work of the supervisory authority"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "To make good the damage that was suffered",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "How does “explicit” consent for special categories go beyond ordinary consent?",
+    "choices": [
+      "It requires an express statement, not just a clear act",
+      "It has to be given again at the beginning of every month",
+      "It can no longer be withdrawn once the processing has started",
+      "It requires a document certified by a notary or a public body"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "It requires an express statement, not just a clear act",
+    "source": "GDPR_Demo Test_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A Brussels-based group wants binding corporate rules (BCRs) for transfers to its subsidiary in Mexico. Which diagram is correct?",
+    "choices": [
+      "Mexican regulator to Group HQ to Subsidiary. Approved by the importer's regulator",
+      "Group HQ to Unrelated supplier. BCRs cover any recipient",
+      "Lead SA (Belgium) to Group HQ to Subsidiary. Approved under Arts. 47 and 63",
+      "Group HQ to Subsidiary. BCRs work once the group adopts them"
+    ],
+    "answer_key": 2,
+    "detailed_answer": "Lead SA (Belgium) to Group HQ to Subsidiary. Approved under Arts. 47 and 63",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A US marketing firm with no EU presence hires a processor in Lisbon, which sends the processed data back to the firm. Which diagram is correct?",
+    "choices": [
+      "Processor to Marketing firm. A transfer: e.g. SCCs Module 4 (processor to controller)",
+      "Processor to Marketing firm. Only US law governs the return",
+      "Processor to Marketing firm. Needs every data subject's explicit consent",
+      "Processor to Marketing firm. Data returning to its source is never a transfer"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Processor to Marketing firm. A transfer: e.g. SCCs Module 4 (processor to controller)",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "Which diagram applies the last-resort derogation in Art. 49(1), second subparagraph (compelling legitimate interests), correctly?",
+    "choices": [
+      "Compelling interest to Transfer to Tell no one. No notification is needed",
+      "Repetitive transfers to Legitimate interest to Transfer. Suitable for large-scale marketing",
+      "Compelling interests to SCCs. Use this before SCCs",
+      "No other ground to Not repetitive to Compelling interest to Inform SA and data subject. Used only when nothing else applies"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "No other ground to Not repetitive to Compelling interest to Inform SA and data subject. Used only when nothing else applies",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A Rome travel agency books a hotel in Thailand for a client. Which diagram applies the contract derogation in Art. 49(1)(b) correctly?",
+    "choices": [
+      "Travel agency to Hotel. Necessary for this client's contract (Art. 49(1)(b))",
+      "Travel agency to Hotel. The hotel must sign SCCs before the derogation applies",
+      "Travel agency to Hotel. Fits systematic, repeated transfers",
+      "Travel agency to Hotel. Contract necessity covers all clients' data"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Travel agency to Hotel. Necessary for this client's contract (Art. 49(1)(b))",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A Munich car maker sends employee HR data to a US company. Which diagram applies the EU–US Data Privacy Framework correctly?",
+    "choices": [
+      "Car maker to US company. Still an Art. 46 transfer: SCCs required",
+      "Car maker to US company. Art. 45 adequacy: no SCCs needed",
+      "Car maker to US company. Art. 45: every US company is covered",
+      "Car maker to US company. DPF transfers need SA authorisation"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Car maker to US company. Art. 45 adequacy: no SCCs needed",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "Which diagram shows the correct order of checks before an EEA company sends personal data to a third country?",
+    "choices": [
+      "Ask the SA for approval to Transfer. SA approval replaces both checks",
+      "General rules to Chapter V ground to Transfer. Both layers apply (Art. 44)",
+      "Chapter V ground to Transfer. Chapter V replaces the lawful basis",
+      "Sign SCCs to Transfer to Find a lawful basis. A lawful basis can be added later"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "General rules to Chapter V ground to Transfer. Both layers apply (Art. 44)",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A Lyon bank sends data to a US processor under SCCs; the processor uses a sub-processor in India. Which diagram is correct?",
+    "choices": [
+      "Bank to Processor to Sub-processor. Onward transfer only if India is adequate",
+      "Bank to Processor to Sub-processor. Same protection must follow the data (Art. 44 + SCCs)",
+      "Bank to Processor to Sub-processor. GDPR protection ends at the first importer",
+      "Bank to Processor to Sub-processor. Only the sub-processor's local law applies"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Bank to Processor to Sub-processor. Same protection must follow the data (Art. 44 + SCCs)",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A Singapore online shop sells directly to customers in Germany, who type their details into its website. Which diagram is correct?",
+    "choices": [
+      "Customer to Online shop. A transfer: the shop signs SCCs with each customer",
+      "Customer to Online shop. No transfer, but the shop is subject to the GDPR (Art. 3(2))",
+      "Customer to Online shop. The GDPR does not apply to a non-EU shop",
+      "Customer to Online shop. A transfer: it needs an adequacy decision for Singapore"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Customer to Online shop. No transfer, but the shop is subject to the GDPR (Art. 3(2))",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A Vienna fitness app wants to rely on explicit consent to send a user's data to a partner in a country with no adequacy decision and no safeguards. Which diagram is correct?",
+    "choices": [
+      "Consent in the T&Cs to Daily transfers. Accepting the T&Cs is explicit consent",
+      "Explicit consent to Consent withdrawn to Transfers continue. Withdrawal does not stop the transfers",
+      "No risk information to User ticks 'I agree' to Transfer. Information on risks is optional",
+      "Inform of risks to Explicit consent to Transfer. Consent after being told the risks (Art. 49(1)(a))"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "Inform of risks to Explicit consent to Transfer. Consent after being told the risks (Art. 49(1)(a))",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A Dutch SaaS company uses SCCs to send customer data to a processor in India. Which diagram reflects Schrems II (C-311/18)?",
+    "choices": [
+      "Sign 2021 SCCs to Assess Indian law to Add measures to Transfer. Exporter checks before and during the transfer",
+      "Sign 2021 SCCs to SA authorisation to Transfer. Every SCC transfer needs SA approval",
+      "Assess Indian law to Transfer. An assessment can replace the SCCs",
+      "Sign 2021 SCCs to Transfer. SCCs alone are always enough"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Sign 2021 SCCs to Assess Indian law to Add measures to Transfer. Exporter checks before and during the transfer",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A US court orders a Madrid company to hand over EU customers' data. Which diagram is correct?",
+    "choices": [
+      "Company to US court. Art. 48 bans every disclosure to foreign authorities",
+      "Company to US court. A foreign court order alone is a transfer basis",
+      "Company to US court. The GDPR obliges the company to comply",
+      "US court to Spanish authority to Company. Recognised if based on a treaty (e.g. MLAT); other Chapter V grounds may also apply"
+    ],
+    "answer_key": 3,
+    "detailed_answer": "US court to Spanish authority to Company. Recognised if based on a treaty (e.g. MLAT); other Chapter V grounds may also apply",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "Which diagram shows a data flow that needs no Chapter V transfer tool?",
+    "choices": [
+      "Spanish retailer to UK subsidiary. Within the EEA: free movement",
+      "French retailer to Payment processor. Within the EEA: free movement (Art. 1(3))",
+      "Italian bank to Group branch. Same corporate group: not a transfer",
+      "German insurer to Cloud provider. Storage only: not a transfer"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "French retailer to Payment processor. Within the EEA: free movement (Art. 1(3))",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "Which diagram shows the order in which the Chapter V grounds are considered?",
+    "choices": [
+      "Derogations to Safeguards to Adequacy",
+      "Adequacy to Safeguards to Derogations",
+      "Safeguards to Adequacy to Derogations",
+      "Explicit consent to Adequacy to Safeguards"
+    ],
+    "answer_key": 1,
+    "detailed_answer": "Adequacy to Safeguards to Derogations",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "A Hamburg parent company sends payroll data to its subsidiary in Hanoi. Which diagram is correct?",
+    "choices": [
+      "Parent company to Subsidiary. Art. 46: SCCs or BCRs + transfer impact assessment",
+      "Parent company to Subsidiary. A Vietnamese filing replaces EU safeguards",
+      "Parent company to Subsidiary. Art. 45: Vietnam has an EU adequacy decision",
+      "Parent company to Subsidiary. Art. 49: routine employee consent is the normal route"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "Parent company to Subsidiary. Art. 46: SCCs or BCRs + transfer impact assessment",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
+  },
+  {
+    "question_text": "An Irish HR firm keeps its data on servers in Dublin, but an IT support vendor in Vietnam can log in remotely to view the files. Which diagram is correct?",
+    "choices": [
+      "HR firm to IT support vendor. Remote access is a transfer: Chapter V applies",
+      "HR firm to IT support vendor. Vietnam's PDPL protects it: no Chapter V tool needed",
+      "HR firm to IT support vendor. A transfer only if files are downloaded",
+      "HR firm to IT support vendor. Data stays in Dublin: no transfer"
+    ],
+    "answer_key": 0,
+    "detailed_answer": "HR firm to IT support vendor. Remote access is a transfer: Chapter V applies",
+    "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
   }
 ]
