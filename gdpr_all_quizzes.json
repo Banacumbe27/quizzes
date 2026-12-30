@@ -2287,6 +2287,12 @@
       "Lead SA (Belgium) to Group HQ to Subsidiary. Approved under Arts. 47 and 63",
       "Group HQ to Subsidiary. BCRs work once the group adopts them"
     ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q6c.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q6a.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q6d.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q6b.png"
+    ],
     "answer_key": 2,
     "detailed_answer": "Lead SA (Belgium) to Group HQ to Subsidiary. Approved under Arts. 47 and 63",
     "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
@@ -2298,6 +2304,12 @@
       "Processor to Marketing firm. Only US law governs the return",
       "Processor to Marketing firm. Needs every data subject's explicit consent",
       "Processor to Marketing firm. Data returning to its source is never a transfer"
+    ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q15c.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q15b.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q15d.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q15a.png"
     ],
     "answer_key": 0,
     "detailed_answer": "Processor to Marketing firm. A transfer: e.g. SCCs Module 4 (processor to controller)",
@@ -2311,6 +2323,12 @@
       "Compelling interests to SCCs. Use this before SCCs",
       "No other ground to Not repetitive to Compelling interest to Inform SA and data subject. Used only when nothing else applies"
     ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q9c.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q9b.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q9d.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q9a.png"
+    ],
     "answer_key": 3,
     "detailed_answer": "No other ground to Not repetitive to Compelling interest to Inform SA and data subject. Used only when nothing else applies",
     "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
@@ -2322,6 +2340,12 @@
       "Travel agency to Hotel. The hotel must sign SCCs before the derogation applies",
       "Travel agency to Hotel. Fits systematic, repeated transfers",
       "Travel agency to Hotel. Contract necessity covers all clients' data"
+    ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q14b.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q14c.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q14d.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q14a.png"
     ],
     "answer_key": 0,
     "detailed_answer": "Travel agency to Hotel. Necessary for this client's contract (Art. 49(1)(b))",
@@ -2335,6 +2359,12 @@
       "Car maker to US company. Art. 45: every US company is covered",
       "Car maker to US company. DPF transfers need SA authorisation"
     ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q4d.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q4c.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q4a.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q4b.png"
+    ],
     "answer_key": 1,
     "detailed_answer": "Car maker to US company. Art. 45 adequacy: no SCCs needed",
     "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
@@ -2346,6 +2376,12 @@
       "General rules to Chapter V ground to Transfer. Both layers apply (Art. 44)",
       "Chapter V ground to Transfer. Chapter V replaces the lawful basis",
       "Sign SCCs to Transfer to Find a lawful basis. A lawful basis can be added later"
+    ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q2d.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q2a.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q2b.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q2c.png"
     ],
     "answer_key": 1,
     "detailed_answer": "General rules to Chapter V ground to Transfer. Both layers apply (Art. 44)",
@@ -2359,6 +2395,12 @@
       "Bank to Processor to Sub-processor. GDPR protection ends at the first importer",
       "Bank to Processor to Sub-processor. Only the sub-processor's local law applies"
     ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q7d.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q7b.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q7a.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q7c.png"
+    ],
     "answer_key": 1,
     "detailed_answer": "Bank to Processor to Sub-processor. Same protection must follow the data (Art. 44 + SCCs)",
     "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
@@ -2370,6 +2412,12 @@
       "Customer to Online shop. No transfer, but the shop is subject to the GDPR (Art. 3(2))",
       "Customer to Online shop. The GDPR does not apply to a non-EU shop",
       "Customer to Online shop. A transfer: it needs an adequacy decision for Singapore"
+    ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q12a.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q12c.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q12b.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q12d.png"
     ],
     "answer_key": 1,
     "detailed_answer": "Customer to Online shop. No transfer, but the shop is subject to the GDPR (Art. 3(2))",
@@ -2383,6 +2431,12 @@
       "No risk information to User ticks 'I agree' to Transfer. Information on risks is optional",
       "Inform of risks to Explicit consent to Transfer. Consent after being told the risks (Art. 49(1)(a))"
     ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q8a.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q8d.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q8b.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q8c.png"
+    ],
     "answer_key": 3,
     "detailed_answer": "Inform of risks to Explicit consent to Transfer. Consent after being told the risks (Art. 49(1)(a))",
     "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
@@ -2394,6 +2448,12 @@
       "Sign 2021 SCCs to SA authorisation to Transfer. Every SCC transfer needs SA approval",
       "Assess Indian law to Transfer. An assessment can replace the SCCs",
       "Sign 2021 SCCs to Transfer. SCCs alone are always enough"
+    ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q5a.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q5c.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q5d.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q5b.png"
     ],
     "answer_key": 0,
     "detailed_answer": "Sign 2021 SCCs to Assess Indian law to Add measures to Transfer. Exporter checks before and during the transfer",
@@ -2407,6 +2467,12 @@
       "Company to US court. The GDPR obliges the company to comply",
       "US court to Spanish authority to Company. Recognised if based on a treaty (e.g. MLAT); other Chapter V grounds may also apply"
     ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q10b.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q10a.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q10c.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q10d.png"
+    ],
     "answer_key": 3,
     "detailed_answer": "US court to Spanish authority to Company. Recognised if based on a treaty (e.g. MLAT); other Chapter V grounds may also apply",
     "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
@@ -2418,6 +2484,12 @@
       "French retailer to Payment processor. Within the EEA: free movement (Art. 1(3))",
       "Italian bank to Group branch. Same corporate group: not a transfer",
       "German insurer to Cloud provider. Storage only: not a transfer"
+    ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q1a.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q1b.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q1c.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q1d.png"
     ],
     "answer_key": 1,
     "detailed_answer": "French retailer to Payment processor. Within the EEA: free movement (Art. 1(3))",
@@ -2431,6 +2503,12 @@
       "Safeguards to Adequacy to Derogations",
       "Explicit consent to Adequacy to Safeguards"
     ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q3a.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q3d.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q3b.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q3c.png"
+    ],
     "answer_key": 1,
     "detailed_answer": "Adequacy to Safeguards to Derogations",
     "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
@@ -2443,6 +2521,12 @@
       "Parent company to Subsidiary. Art. 45: Vietnam has an EU adequacy decision",
       "Parent company to Subsidiary. Art. 49: routine employee consent is the normal route"
     ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q13a.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q13d.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q13b.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q13c.png"
+    ],
     "answer_key": 0,
     "detailed_answer": "Parent company to Subsidiary. Art. 46: SCCs or BCRs + transfer impact assessment",
     "source": "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html"
@@ -2454,6 +2538,12 @@
       "HR firm to IT support vendor. Vietnam's PDPL protects it: no Chapter V tool needed",
       "HR firm to IT support vendor. A transfer only if files are downloaded",
       "HR firm to IT support vendor. Data stays in Dublin: no transfer"
+    ],
+    "choice_images": [
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q11b.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q11d.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q11c.png",
+      "sources/Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle_files/q11a.png"
     ],
     "answer_key": 0,
     "detailed_answer": "HR firm to IT support vendor. Remote access is a transfer: Chapter V applies",

@@ -245,6 +245,24 @@
       color: var(--text);
     }
 
+    .choice-content {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .choice-img {
+      max-width: 100%;
+      width: 420px;
+      height: auto;
+      border-radius: 8px;
+      background: #fff;
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
     .choice.correct {
       border-color: var(--correct);
       background: var(--correct-bg);
@@ -481,10 +499,20 @@
     function buildDeck(questions) {
       const doShuffleChoices = $("shuffleChoices").checked;
       return questions.map(q => {
-        const indexed = q.choices.map((text, idx) => ({ text, isCorrect: idx === q.answer_key }));
+        const imgs = Array.isArray(q.choice_images) ? q.choice_images : [];
+        const indexed = q.choices.map((text, idx) => ({
+          text,
+          image: imgs[idx] || null,
+          isCorrect: idx === q.answer_key
+        }));
         const ordered = doShuffleChoices ? shuffle(indexed) : indexed;
         const correctIndex = ordered.findIndex(c => c.isCorrect);
-        return { q, choices: ordered.map(c => c.text), correctIndex };
+        return {
+          q,
+          choices: ordered.map(c => c.text),
+          images: ordered.map(c => c.image),
+          correctIndex
+        };
       });
     }
 
@@ -547,8 +575,29 @@
       item.choices.forEach((choiceText, idx) => {
         const btn = document.createElement("button");
         btn.className = "choice";
-        btn.innerHTML = `<span class="letter">${LETTERS[idx] || idx + 1}</span><span></span>`;
-        btn.querySelector("span:last-child").textContent = choiceText;
+
+        const letter = document.createElement("span");
+        letter.className = "letter";
+        letter.textContent = LETTERS[idx] || idx + 1;
+        btn.appendChild(letter);
+
+        const content = document.createElement("div");
+        content.className = "choice-content";
+
+        const imgSrc = item.images && item.images[idx];
+        if (imgSrc) {
+          const img = document.createElement("img");
+          img.className = "choice-img";
+          img.src = imgSrc;
+          img.alt = choiceText;
+          content.appendChild(img);
+        }
+
+        const label = document.createElement("span");
+        label.textContent = choiceText;
+        content.appendChild(label);
+
+        btn.appendChild(content);
 
         if (chosen !== null) {
           btn.disabled = true;

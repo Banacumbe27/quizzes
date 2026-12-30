@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GDPR Quiz Practice</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #334155;
+      --border: #475569;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --correct: #22c55e;
+      --correct-bg: rgba(34, 197, 94, 0.14);
+      --wrong: #ef4444;
+      --wrong-bg: rgba(239, 68, 68, 0.14);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+      padding: 24px 16px 48px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    header .subtitle {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .controls-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .controls-grid {
+        grid-template-columns: 1.6fr 1fr;
+        align-items: end;
+      }
+    }
+
+    label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+
+    select, button, input[type="number"] {
+      font-family: inherit;
+      font-size: 0.95rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      padding: 10px 12px;
+      outline: none;
+    }
+
+    select { width: 100%; cursor: pointer; }
+    select:focus, button:focus-visible, input[type="number"]:focus {
+      border-color: var(--accent);
+    }
+
+    .mode-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    button {
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.15s, border-color 0.15s, transform 0.05s;
+    }
+
+    button:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #082f49;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+
+    .btn-secondary {
+      background: var(--surface-2);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover { background: #3f4f66; }
+
+    .btn-ghost {
+      background: transparent;
+      border-color: var(--border);
+      color: var(--muted);
+    }
+    .btn-ghost:hover { color: var(--text); border-color: var(--text); }
+
+    .btn-mode.active {
+      background: var(--accent);
+      color: #082f49;
+      border-color: var(--accent);
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      cursor: pointer;
+      user-select: none;
+    }
+    .checkbox-row input { width: 16px; height: 16px; accent-color: var(--accent); cursor: pointer; }
+
+    .status-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: var(--surface-2);
+      color: var(--accent);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 6px;
+      background: var(--bg);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--accent);
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .question-text {
+      font-size: 1.12rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+      white-space: pre-wrap;
+    }
+
+    .choices {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .choice {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      width: 100%;
+      text-align: left;
+      padding: 13px 15px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      font-size: 0.96rem;
+      font-weight: 400;
+      line-height: 1.45;
+      cursor: pointer;
+    }
+
+    .choice:hover:not(:disabled) {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.08);
+    }
+
+    .choice:disabled { cursor: default; }
+
+    .choice .letter {
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+      background: var(--surface-2);
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--text);
+    }
+
+    .choice-content {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .choice-img {
+      max-width: 100%;
+      width: 420px;
+      height: auto;
+      border-radius: 8px;
+      background: #fff;
+      padding: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .choice.correct {
+      border-color: var(--correct);
+      background: var(--correct-bg);
+    }
+    .choice.correct .letter { background: var(--correct); color: #052e16; }
+
+    .choice.wrong {
+      border-color: var(--wrong);
+      background: var(--wrong-bg);
+    }
+    .choice.wrong .letter { background: var(--wrong); color: #450a0a; }
+
+    .feedback {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      font-size: 0.94rem;
+      display: none;
+    }
+    .feedback.show { display: block; }
+    .feedback.correct {
+      background: var(--correct-bg);
+      border: 1px solid var(--correct);
+    }
+    .feedback.wrong {
+      background: var(--wrong-bg);
+      border: 1px solid var(--wrong);
+    }
+    .feedback strong { display: block; margin-bottom: 4px; }
+
+    .nav-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .nav-group { display: flex; gap: 8px; align-items: center; }
+
+    .jump-input {
+      width: 72px;
+      text-align: center;
+      padding: 8px 6px;
+    }
+
+    .hint {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    .hidden { display: none !important; }
+
+    .file-fallback {
+      text-align: center;
+      padding: 28px 16px;
+    }
+    .file-fallback p { color: var(--muted); margin: 8px 0 16px; font-size: 0.92rem; }
+    .file-fallback input[type="file"] { display: none; }
+    .file-label {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #082f49;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .summary h2 { font-size: 1.4rem; margin-bottom: 8px; }
+    .summary .big-score {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 12px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>GDPR Quiz Practice</h1>
+        <div class="subtitle" id="totalInfo">Loading questions…</div>
+      </div>
+      <div id="scoreDisplay" class="badge">Score: 0 / 0</div>
+    </header>
+
+    <!-- Fallback if opened via file:// and browser blocks fetch -->
+    <div id="fallbackCard" class="card file-fallback hidden">
+      <h2>Load Quiz JSON</h2>
+      <p>Your browser blocked auto-loading <code>gdpr_all_quizzes.json</code> from <code>file://</code>.<br/>Pick the file manually below (or serve this folder with <code>python3 -m http.server</code>).</p>
+      <label class="file-label" for="jsonFileInput">Choose gdpr_all_quizzes.json</label>
+      <input type="file" id="jsonFileInput" accept=".json,application/json" />
+    </div>
+
+    <!-- Setup / Controls -->
+    <div id="controlsCard" class="card hidden">
+      <div class="controls-grid">
+        <div>
+          <label for="sourceSelect">Select Quiz Source</label>
+          <select id="sourceSelect"></select>
+        </div>
+        <div>
+          <label>Quick Actions</label>
+          <div style="display:flex; gap:8px;">
+            <button id="startSourceBtn" class="btn-primary" style="flex:1;">Start Selected</button>
+            <button id="resetBtn" class="btn-ghost" title="Restart current session">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mode-buttons">
+        <button id="modeSourceBtn" class="btn-secondary btn-mode active" data-mode="source">Selected Source</button>
+        <button id="modeRandomAllBtn" class="btn-secondary btn-mode" data-mode="random-all">Random All</button>
+        <button id="modeCycleAllBtn" class="btn-secondary btn-mode" data-mode="cycle-all">Cycle Through All</button>
+      </div>
+
+      <label class="checkbox-row">
+        <input type="checkbox" id="shuffleChoices" checked />
+        Shuffle answer choices
+      </label>
+    </div>
+
+    <!-- Quiz View -->
+    <div id="quizCard" class="card hidden">
+      <div class="status-bar">
+        <span id="progressText">Question 1 of 1</span>
+        <span id="sourceBadge" class="badge"></span>
+      </div>
+      <div class="progress-track">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+
+      <div id="questionText" class="question-text"></div>
+      <div id="choicesBox" class="choices"></div>
+
+      <div id="feedbackBox" class="feedback">
+        <strong id="feedbackTitle"></strong>
+        <div id="feedbackBody"></div>
+      </div>
+
+      <div class="nav-row">
+        <div class="nav-group">
+          <button id="prevBtn" class="btn-secondary">&larr; Prev</button>
+          <button id="nextBtn" class="btn-primary">Next &rarr;</button>
+        </div>
+        <div class="nav-group">
+          <span style="font-size:0.85rem;color:var(--muted);">Go to #</span>
+          <input id="jumpInput" class="jump-input" type="number" min="1" placeholder="1" />
+          <button id="jumpBtn" class="btn-ghost">Go</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Summary View -->
+    <div id="summaryCard" class="card summary hidden">
+      <h2>Quiz Complete</h2>
+      <div id="summarySubtitle" style="color:var(--muted);"></div>
+      <div id="summaryScore" class="big-score"></div>
+      <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:16px;">
+        <button id="retryBtn" class="btn-primary">Restart This Set</button>
+        <button id="retryMissedBtn" class="btn-secondary">Practice Missed</button>
+        <button id="randomAllAgainBtn" class="btn-ghost">Random All</button>
+      </div>
+    </div>
+
+    <div id="hintText" class="hint hidden">
+      Shortcuts: <strong>1–4</strong> select answer &middot; <strong>&larr; / &rarr;</strong> prev/next &middot; <strong>Enter</strong> next question
+    </div>
+  </div>
+
+  <script>
+    const FRIENDLY_NAMES = {
+      "Qwen_json_20261212_mv48jxsmd.json": "GDPR Principles Quiz 01",
+      "gdpr_principles_quiz_02.json": "GDPR Principles Quiz 02",
+      "gdpr_remedies_40_questions.json": "Remedies, Liability & Compensation",
+      "gdpr_dpia_quiz.json": "GDPR Quiz on DPIA",
+      "GDPR_Demo Test_ Attempt review _ VGU Moodle.html": "GDPR Demo Test",
+      "Quiz on GDPR International Transfer of Data_ Attempt review _ VGU Moodle.html": "International Transfer of Data"
+    };
+
+    const LETTERS = ["A", "B", "C", "D", "E", "F"];
+
+    let allQuestions = [];
+    let currentDeck = [];     // array of { q, shuffledChoices, correctIndex }
+    let currentIndex = 0;
+    let userAnswers = [];     // array of chosen index (in shuffledChoices) or null
+    let currentMode = "source";
+
+    const $ = id => document.getElementById(id);
+
+    function labelForSource(src) {
+      return FRIENDLY_NAMES[src] || src;
+    }
+
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function initData(data) {
+      allQuestions = data.filter(q => q && q.question_text && Array.isArray(q.choices) && q.choices.length > 0);
+      $("fallbackCard").classList.add("hidden");
+      $("controlsCard").classList.remove("hidden");
+      $("hintText").classList.remove("hidden");
+
+      const counts = {};
+      allQuestions.forEach(q => {
+        const s = q.source || "Unknown";
+        counts[s] = (counts[s] || 0) + 1;
+      });
+
+      const select = $("sourceSelect");
+      select.innerHTML = "";
+      Object.keys(counts).forEach(src => {
+        const opt = document.createElement("option");
+        opt.value = src;
+        opt.textContent = `${labelForSource(src)} (${counts[src]})`;
+        select.appendChild(opt);
+      });
+
+      $("totalInfo").textContent = `${allQuestions.length} questions across ${Object.keys(counts).length} sources`;
+      startMode("source");
+    }
+
+    function buildDeck(questions) {
+      const doShuffleChoices = $("shuffleChoices").checked;
+      return questions.map(q => {
+        const imgs = Array.isArray(q.choice_images) ? q.choice_images : [];
+        const indexed = q.choices.map((text, idx) => ({
+          text,
+          image: imgs[idx] || null,
+          isCorrect: idx === q.answer_key
+        }));
+        const ordered = doShuffleChoices ? shuffle(indexed) : indexed;
+        const correctIndex = ordered.findIndex(c => c.isCorrect);
+        return {
+          q,
+          choices: ordered.map(c => c.text),
+          images: ordered.map(c => c.image),
+          correctIndex
+        };
+      });
+    }
+
+    function setActiveModeButton(mode) {
+      document.querySelectorAll(".btn-mode").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.mode === mode);
+      });
+    }
+
+    function startMode(mode) {
+      currentMode = mode;
+      setActiveModeButton(mode);
+
+      let pool = [];
+      if (mode === "source") {
+        const src = $("sourceSelect").value;
+        pool = allQuestions.filter(q => (q.source || "Unknown") === src);
+      } else if (mode === "random-all") {
+        pool = shuffle(allQuestions);
+      } else if (mode === "cycle-all") {
+        pool = allQuestions.slice();
+      }
+
+      currentDeck = buildDeck(pool);
+      currentIndex = 0;
+      userAnswers = new Array(currentDeck.length).fill(null);
+
+      $("summaryCard").classList.add("hidden");
+      $("quizCard").classList.remove("hidden");
+      $("jumpInput").max = currentDeck.length;
+      renderQuestion();
+    }
+
+    function updateScoreBadge() {
+      let answered = 0, correct = 0;
+      for (let i = 0; i < userAnswers.length; i++) {
+        if (userAnswers[i] !== null) {
+          answered++;
+          if (userAnswers[i] === currentDeck[i].correctIndex) correct++;
+        }
+      }
+      $("scoreDisplay").textContent = `Score: ${correct} / ${answered}`;
+      return { answered, correct };
+    }
+
+    function renderQuestion() {
+      if (!currentDeck.length) return;
+      const item = currentDeck[currentIndex];
+      const chosen = userAnswers[currentIndex];
+
+      $("progressText").textContent = `Question ${currentIndex + 1} of ${currentDeck.length}`;
+      $("sourceBadge").textContent = labelForSource(item.q.source || "Unknown");
+      const pct = ((currentIndex + 1) / currentDeck.length) * 100;
+      $("progressFill").style.width = `${pct}%`;
+
+      $("questionText").textContent = item.q.question_text;
+
+      const box = $("choicesBox");
+      box.innerHTML = "";
+      item.choices.forEach((choiceText, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "choice";
+
+        const letter = document.createElement("span");
+        letter.className = "letter";
+        letter.textContent = LETTERS[idx] || idx + 1;
+        btn.appendChild(letter);
+
+        const content = document.createElement("div");
+        content.className = "choice-content";
+
+        const imgSrc = item.images && item.images[idx];
+        if (imgSrc) {
+          const img = document.createElement("img");
+          img.className = "choice-img";
+          img.src = imgSrc;
+          img.alt = choiceText;
+          content.appendChild(img);
+        }
+
+        const label = document.createElement("span");
+        label.textContent = choiceText;
+        content.appendChild(label);
+
+        btn.appendChild(content);
+
+        if (chosen !== null) {
+          btn.disabled = true;
+          if (idx === item.correctIndex) btn.classList.add("correct");
+          else if (idx === chosen) btn.classList.add("wrong");
+        } else {
+          btn.addEventListener("click", () => selectAnswer(idx));
+        }
+        box.appendChild(btn);
+      });
+
+      const fb = $("feedbackBox");
+      if (chosen !== null) {
+        const isRight = chosen === item.correctIndex;
+        fb.className = `feedback show ${isRight ? "correct" : "wrong"}`;
+        $("feedbackTitle").textContent = isRight ? "Correct!" : "Incorrect";
+        const detail = item.q.detailed_answer || item.choices[item.correctIndex] || "";
+        $("feedbackBody").textContent = isRight ? detail : `Correct answer: ${detail}`;
+      } else {
+        fb.className = "feedback";
+      }
+
+      $("prevBtn").disabled = currentIndex === 0;
+      const isLast = currentIndex === currentDeck.length - 1;
+      $("nextBtn").textContent = isLast
+        ? (currentMode === "cycle-all" ? "Loop to #1 ↻" : "Finish")
+        : "Next →";
+
+      updateScoreBadge();
+    }
+
+    function selectAnswer(idx) {
+      if (userAnswers[currentIndex] !== null) return;
+      userAnswers[currentIndex] = idx;
+      renderQuestion();
+    }
+
+    function goNext() {
+      if (!currentDeck.length) return;
+      if (currentIndex < currentDeck.length - 1) {
+        currentIndex++;
+        renderQuestion();
+      } else if (currentMode === "cycle-all") {
+        currentIndex = 0;
+        renderQuestion();
+      } else {
+        showSummary();
+      }
+    }
+
+    function goPrev() {
+      if (currentIndex > 0) {
+        currentIndex--;
+        renderQuestion();
+      }
+    }
+
+    function showSummary() {
+      const { answered, correct } = updateScoreBadge();
+      const total = currentDeck.length;
+      const pct = total ? Math.round((correct / total) * 100) : 0;
+      const missedCount = currentDeck.filter((_, i) => userAnswers[i] !== null && userAnswers[i] !== currentDeck[i].correctIndex).length;
+
+      $("quizCard").classList.add("hidden");
+      $("summaryCard").classList.remove("hidden");
+      $("summarySubtitle").textContent = `Answered ${answered} of ${total} questions (${missedCount} missed).`;
+      $("summaryScore").textContent = `${correct} / ${total} (${pct}%)`;
+      $("retryMissedBtn").disabled = missedCount === 0;
+    }
+
+    // Event bindings
+    $("modeSourceBtn").addEventListener("click", () => startMode("source"));
+    $("modeRandomAllBtn").addEventListener("click", () => startMode("random-all"));
+    $("modeCycleAllBtn").addEventListener("click", () => startMode("cycle-all"));
+    $("startSourceBtn").addEventListener("click", () => startMode("source"));
+    $("sourceSelect").addEventListener("change", () => startMode("source"));
+    $("resetBtn").addEventListener("click", () => startMode(currentMode));
+    $("shuffleChoices").addEventListener("change", () => startMode(currentMode));
+
+    $("prevBtn").addEventListener("click", goPrev);
+    $("nextBtn").addEventListener("click", goNext);
+    $("jumpBtn").addEventListener("click", () => {
+      const n = parseInt($("jumpInput").value, 10);
+      if (!isNaN(n) && n >= 1 && n <= currentDeck.length) {
+        currentIndex = n - 1;
+        $("summaryCard").classList.add("hidden");
+        $("quizCard").classList.remove("hidden");
+        renderQuestion();
+      }
+    });
+
+    $("retryBtn").addEventListener("click", () => startMode(currentMode));
+    $("randomAllAgainBtn").addEventListener("click", () => startMode("random-all"));
+    $("retryMissedBtn").addEventListener("click", () => {
+      const missed = currentDeck
+        .filter((item, i) => userAnswers[i] !== null && userAnswers[i] !== item.correctIndex)
+        .map(item => item.q);
+      if (!missed.length) return;
+      currentDeck = buildDeck(missed);
+      currentIndex = 0;
+      userAnswers = new Array(currentDeck.length).fill(null);
+      $("summaryCard").classList.add("hidden");
+      $("quizCard").classList.remove("hidden");
+      renderQuestion();
+    });
+
+    // Keyboard shortcuts
+    document.addEventListener("keydown", e => {
+      if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+      if ($("quizCard").classList.contains("hidden")) return;
+      const num = parseInt(e.key, 10);
+      if (num >= 1 && num <= currentDeck[currentIndex]?.choices.length) {
+        selectAnswer(num - 1);
+      } else if (e.key === "ArrowRight" || e.key === "Enter") {
+        goNext();
+      } else if (e.key === "ArrowLeft") {
+        goPrev();
+      }
+    });
+
+    // File fallback
+    $("jsonFileInput").addEventListener("change", e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        try {
+          initData(JSON.parse(ev.target.result));
+        } catch (err) {
+          alert("Could not parse JSON file: " + err.message);
+        }
+      };
+      reader.readAsText(file);
+    });
+
+    // Auto-load gdpr_all_quizzes.json
+    fetch("./gdpr_all_quizzes.json")
+      .then(res => {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(initData)
+      .catch(() => {
+        $("totalInfo").textContent = "Manual file load required";
+        $("fallbackCard").classList.remove("hidden");
+      });
+  </script>
+</body>
+</html>
